@@ -1,0 +1,37 @@
+[
+  {
+    "repo": "claude-seo",
+    "url": "https://github.com/AgricIDaniel/claude-seo",
+    "commit": "63e1a5905c709e2149f0143d6c29b67892baa140",
+    "license": "MIT",
+    "tracked_files": 646
+  },
+  {
+    "repo": "marketingskills",
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+    "license": "MIT",
+    "tracked_files": 964
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+    "commit": "8671c172c4c5f3cade0ce1e365effd0e727e5ebd",
+    "license": "Apache-2.0",
+    "tracked_files": 970
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "commit": "aed4de4e3beb80b812c82f628e5a40c36477f15c",
+    "license": "MIT",
+    "tracked_files": 46
+  },
+  {
+    "repo": "geo-optimizer-skill",
+    "url": "https://github.com/Auriti-Labs/geo-optimizer-skill",
+    "commit": "79a4ba3544d06b714bbce244d281578643b63859",
+    "license": "MIT",
+    "tracked_files": 458
+  }
+]

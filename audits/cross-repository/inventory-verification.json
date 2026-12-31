@@ -1,0 +1,14 @@
+{
+  "expected_paths": 3084,
+  "audit_paths": 3084,
+  "counts": {
+    "aaron-marketing-skills": 970,
+    "akii-seo-ai-search-optimizer": 46,
+    "claude-seo": 646,
+    "geo-optimizer-skill": 458,
+    "marketingskills": 964
+  },
+  "missing": [],
+  "unexpected_or_hash_mismatches": [],
+  "result": "PASS"
+}

@@ -1,0 +1,3 @@
+sha256,repo,path,bytes,type
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,aaron-marketing-skills,tests/fixtures/skill-dashboard/empty/.gitkeep,0,regular
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,geo-optimizer-skill,src/geo_optimizer/py.typed,0,regular

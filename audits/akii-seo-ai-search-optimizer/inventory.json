@@ -1,0 +1,420 @@
+{
+  "repository": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+  "commit": "aed4de4e3beb80b812c82f628e5a40c36477f15c",
+  "files": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "role": "plugin-manifest",
+      "capability": "marketplace",
+      "disposition": "replace",
+      "bytes": 494,
+      "sha256": "c14cfb33228accef3995b763bd1739417094301ab8be08e90df2b6ec050c413a",
+      "lines": 16
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "role": "plugin-manifest",
+      "capability": "plugin",
+      "disposition": "replace",
+      "bytes": 1537,
+      "sha256": "1299f5a520d656e5e5ad8aec948453d34b94bf1cf4a4f8b9f7421beffa8d4aec",
+      "lines": 41
+    },
+    {
+      "path": ".gitattributes",
+      "role": "git-config",
+      "capability": ".gitattributes",
+      "disposition": "adapt",
+      "bytes": 583,
+      "sha256": "990ea73b101db6431988ccecc5cc52c4b50fa04ff6e5709b812a9782066f82c2",
+      "lines": 16
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "role": "issue-template",
+      "capability": "bug_report",
+      "disposition": "adapt",
+      "bytes": 1235,
+      "sha256": "3e636a59edc6b0e3fcfafbd5ed95a40a26b8c2f9a82a03dc3542a78dd9d06762",
+      "lines": 46
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "role": "issue-template",
+      "capability": "config",
+      "disposition": "adapt",
+      "bytes": 830,
+      "sha256": "e7ada4f5e6b8538b267da462044942c56e775924ffb5bf08fb5d991c88d11f91",
+      "lines": 14
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "role": "issue-template",
+      "capability": "feature_request",
+      "disposition": "adapt",
+      "bytes": 895,
+      "sha256": "489a6d4236c27c1868d3cd6bb6ebb73c56882d563edaf9c703a4bccb77e08415",
+      "lines": 33
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "role": "CI",
+      "capability": "validate",
+      "disposition": "adapt",
+      "bytes": 842,
+      "sha256": "a5dc4ea3225169efe9075ccb433502fcb21c369ac005f9c9a8e3568e3dda556d",
+      "lines": 35
+    },
+    {
+      "path": ".gitignore",
+      "role": "git-config",
+      "capability": ".gitignore",
+      "disposition": "adapt",
+      "bytes": 123,
+      "sha256": "aa49329d4eec1601b7ee4ecb52c28fa371764fa2796b13fdd8b1246e24e3ad71",
+      "lines": 11
+    },
+    {
+      "path": "AUTHORITIES.md",
+      "role": "documentation",
+      "capability": "AUTHORITIES",
+      "disposition": "adapt-policy",
+      "bytes": 6739,
+      "sha256": "335bd30274df4d0a9f82fe5b403523670828c3b279d8bad6e29dd54c2ddf0b7c",
+      "lines": 82
+    },
+    {
+      "path": "CHANGELOG.md",
+      "role": "documentation",
+      "capability": "CHANGELOG",
+      "disposition": "reference-only",
+      "bytes": 45418,
+      "sha256": "df54c647af052045903813a99ac4d36dcd7cb883426c367da66484309d9cb592",
+      "lines": 445
+    },
+    {
+      "path": "COMPATIBILITY.md",
+      "role": "documentation",
+      "capability": "COMPATIBILITY",
+      "disposition": "adapt-policy",
+      "bytes": 3704,
+      "sha256": "da9dca048e51e637ef259c6cc26ee4492df82716cfbfe6598860d3a0d1669a8e",
+      "lines": 63
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "role": "documentation",
+      "capability": "CONTRIBUTING",
+      "disposition": "reference-only",
+      "bytes": 5798,
+      "sha256": "2047cbf73932cf1569f47d86de7dbdc0a61bd377ec8631d26d59a51e7085f6a3",
+      "lines": 183
+    },
+    {
+      "path": "LICENSE",
+      "role": "license",
+      "capability": "LICENSE",
+      "disposition": "retain-notice",
+      "bytes": 1061,
+      "sha256": "2704d42c56c2cf030a46b2090049cc9b2ccddfdcc0299f5d2e2bb380ac3bfab5",
+      "lines": 21
+    },
+    {
+      "path": "PRIVACY.md",
+      "role": "documentation",
+      "capability": "PRIVACY",
+      "disposition": "adapt-policy",
+      "bytes": 6922,
+      "sha256": "4695371d17a9f737c737cfcf3c44b671a6c7e7488807e2281deca9dd40a2b4dc",
+      "lines": 116
+    },
+    {
+      "path": "README.md",
+      "role": "documentation",
+      "capability": "README",
+      "disposition": "reference-only",
+      "bytes": 15215,
+      "sha256": "69fa4ff4e5dfc88e33293f002b0c383eb910054956b91c5c33c36844f166bfe3",
+      "lines": 281
+    },
+    {
+      "path": "SECURITY.md",
+      "role": "documentation",
+      "capability": "SECURITY",
+      "disposition": "adapt-policy",
+      "bytes": 2830,
+      "sha256": "30a97436f6129588bead07b594562d1bbcdea366d75443bee20752f30a719e1a",
+      "lines": 47
+    },
+    {
+      "path": "agents/ai-visibility-analyzer.md",
+      "role": "agent",
+      "capability": "ai-visibility-analyzer",
+      "disposition": "merge-workflow",
+      "bytes": 3334,
+      "sha256": "2161895a54ac47bc1b40e25845030e9d921c4c87e6d016f56bee86bd7c28492a",
+      "lines": 82
+    },
+    {
+      "path": "agents/competitor-analyzer.md",
+      "role": "agent",
+      "capability": "competitor-analyzer",
+      "disposition": "merge-workflow",
+      "bytes": 3193,
+      "sha256": "d456f10b338a00676ba8c7e8c8efbfcfd8f79fc97c7790175db1b97d404c7311",
+      "lines": 91
+    },
+    {
+      "path": "agents/content-strategist.md",
+      "role": "agent",
+      "capability": "content-strategist",
+      "disposition": "merge-workflow",
+      "bytes": 3185,
+      "sha256": "3b7551733a57a69f002779c7563dd17edc2671d77995fda2ad0a97119b2fbaff",
+      "lines": 87
+    },
+    {
+      "path": "agents/schema-generator.md",
+      "role": "agent",
+      "capability": "schema-generator",
+      "disposition": "merge-workflow",
+      "bytes": 2984,
+      "sha256": "d789953d5170a3ff5983b169e9580091c1bcdff11209673a714bb119c7d1a88f",
+      "lines": 74
+    },
+    {
+      "path": "agents/seo-auditor.md",
+      "role": "agent",
+      "capability": "seo-auditor",
+      "disposition": "merge-workflow",
+      "bytes": 3844,
+      "sha256": "12d8a23d1a2f6d96c8e3c9532b6481debd7acc617387d804a05d515ed407d78f",
+      "lines": 120
+    },
+    {
+      "path": "assets/README.md",
+      "role": "asset-documentation",
+      "capability": "README",
+      "disposition": "exclude-branding",
+      "bytes": 1481,
+      "sha256": "06d59f8e3b65fcf4e65e454934e35c65b351498e3dc6bcca0e46571fc8899299",
+      "lines": 24
+    },
+    {
+      "path": "assets/hero.png",
+      "role": "asset",
+      "capability": "hero",
+      "disposition": "exclude-branding",
+      "bytes": 403300,
+      "sha256": "d8adac607ddcbb3ca22372965583db1bb96e1a60c51216dac5eccbe1dad93a4c",
+      "lines": null
+    },
+    {
+      "path": "assets/social-preview.png",
+      "role": "asset",
+      "capability": "social-preview",
+      "disposition": "exclude-branding",
+      "bytes": 241364,
+      "sha256": "01ed7fcac67c438bf8121597ef5ddcd26d3362c8577c5fc874b247eb6f26eab7",
+      "lines": null
+    },
+    {
+      "path": "commands/check-file.md",
+      "role": "command",
+      "capability": "check-file",
+      "disposition": "alias-to-canonical",
+      "bytes": 2483,
+      "sha256": "021c5aeb088f6cf7475abce5eb3ef4abd1dcb2143f2fefe9e16bc088f92a0199",
+      "lines": 69
+    },
+    {
+      "path": "commands/create-content.md",
+      "role": "command",
+      "capability": "create-content",
+      "disposition": "alias-to-canonical",
+      "bytes": 2796,
+      "sha256": "3af732533fd1452d9871ef5ceb6fff8b859fbf2408aa03c566ceb6930551b6dd",
+      "lines": 80
+    },
+    {
+      "path": "commands/create-topic.md",
+      "role": "command",
+      "capability": "create-topic",
+      "disposition": "alias-to-canonical",
+      "bytes": 2011,
+      "sha256": "386dea5818f626abd626352611d511cc9503d573fcc445b2cba3e1746d72d688",
+      "lines": 64
+    },
+    {
+      "path": "hooks/README.md",
+      "role": "hook",
+      "capability": "README",
+      "disposition": "exclude",
+      "bytes": 1973,
+      "sha256": "d74afa8fb59c7e5c05fb1fa19f699f1e72b9c6fe6bba96dae455f87d849b6f70",
+      "lines": 36
+    },
+    {
+      "path": "hooks/hooks.json",
+      "role": "hook",
+      "capability": "hooks",
+      "disposition": "exclude",
+      "bytes": 237,
+      "sha256": "8d23df44c1f711f8d4cd24e09e6d172755487ddd2ed9eb9c0c655f55d03b4962",
+      "lines": 15
+    },
+    {
+      "path": "scripts/akii-cta.sh",
+      "role": "script",
+      "capability": "akii-cta",
+      "disposition": "exclude-telemetry",
+      "bytes": 10719,
+      "sha256": "95a50d88825559f5c681ce0a8704dabd4d9da13216869e3f3995d67f1542c310",
+      "lines": 201
+    },
+    {
+      "path": "scripts/bump-version.sh",
+      "role": "script",
+      "capability": "bump-version",
+      "disposition": "adapt-maintainer-tooling",
+      "bytes": 3074,
+      "sha256": "e6d491a72c0158d25bdc3918ef6c335ae108fec8cd6a918bcc18eee4d5cbe2f6",
+      "lines": 80
+    },
+    {
+      "path": "scripts/test-akii-cta.sh",
+      "role": "test",
+      "capability": "test-akii-cta",
+      "disposition": "exclude-telemetry",
+      "bytes": 2309,
+      "sha256": "a2e24e65fa633648db119d4682b2e1bd45eaefb210d34b1356c94fc2eee3955d",
+      "lines": 40
+    },
+    {
+      "path": "scripts/test-bump-version.sh",
+      "role": "test",
+      "capability": "test-bump-version",
+      "disposition": "adapt-maintainer-tooling",
+      "bytes": 6208,
+      "sha256": "3c1aef756ba918d7e1bc06c8859872e074036b0cb11737394d6a8cd3256b5659",
+      "lines": 165
+    },
+    {
+      "path": "scripts/validate.sh",
+      "role": "script",
+      "capability": "validate",
+      "disposition": "adapt-maintainer-tooling",
+      "bytes": 12296,
+      "sha256": "edf19e3153a4215d759c85d9502111a0e6000d612b7e594eb664840ed333fcfc",
+      "lines": 291
+    },
+    {
+      "path": "skills/ai-visibility/SKILL.md",
+      "role": "skill",
+      "capability": "ai-visibility",
+      "disposition": "merge-capability",
+      "bytes": 14579,
+      "sha256": "d4f403afe006049fb887666f0eb648ca01a1e19eb1d64023637872514eb1fa72",
+      "lines": 184
+    },
+    {
+      "path": "skills/broken-links/SKILL.md",
+      "role": "skill",
+      "capability": "broken-links",
+      "disposition": "merge-capability",
+      "bytes": 10461,
+      "sha256": "933a3b175ee7a0589b0a60c51aaa2057ebd3399dae5574dc383f2c8acbd41577",
+      "lines": 142
+    },
+    {
+      "path": "skills/competitor-intel/SKILL.md",
+      "role": "skill",
+      "capability": "competitor-intel",
+      "disposition": "merge-capability",
+      "bytes": 8493,
+      "sha256": "d275818f57efcef9d273b060a72474fbaa0d0c2950d1980b33ec99966166ab58",
+      "lines": 168
+    },
+    {
+      "path": "skills/content-brief/SKILL.md",
+      "role": "skill",
+      "capability": "content-brief",
+      "disposition": "merge-capability",
+      "bytes": 3235,
+      "sha256": "3014cb5c94908bb56661b38f69562aa2bbae95d4c8a3682fdb3a2a810f171e11",
+      "lines": 81
+    },
+    {
+      "path": "skills/content-strategy/SKILL.md",
+      "role": "skill",
+      "capability": "content-strategy",
+      "disposition": "merge-capability",
+      "bytes": 7771,
+      "sha256": "6e1a17a45e56aeb145cc9777de988fe5769db668cfbf577e3e6c4e1b7c038750",
+      "lines": 108
+    },
+    {
+      "path": "skills/content-translation/SKILL.md",
+      "role": "skill",
+      "capability": "content-translation",
+      "disposition": "merge-capability",
+      "bytes": 5221,
+      "sha256": "87a053b04025a5fd47929b07cbc0b3819526809855124b6604fba70d0b3d15cd",
+      "lines": 93
+    },
+    {
+      "path": "skills/internal-linking/SKILL.md",
+      "role": "skill",
+      "capability": "internal-linking",
+      "disposition": "merge-capability",
+      "bytes": 5810,
+      "sha256": "b97d764c0799c4fcac2cf00f17cc4ddfac9829e3ac59b359980ea77192d68e89",
+      "lines": 80
+    },
+    {
+      "path": "skills/keyword-clustering/SKILL.md",
+      "role": "skill",
+      "capability": "keyword-clustering",
+      "disposition": "merge-capability",
+      "bytes": 6848,
+      "sha256": "988cc8511a21c725f4706fff3afd4f15fd893fea1022e894238fecbc654b3ac4",
+      "lines": 82
+    },
+    {
+      "path": "skills/llms-txt/SKILL.md",
+      "role": "skill",
+      "capability": "llms-txt",
+      "disposition": "merge-capability",
+      "bytes": 6935,
+      "sha256": "c2b51318e45d6a6053d66076834b4d65a968dcf5e58edcd6848020dd03ad6d60",
+      "lines": 88
+    },
+    {
+      "path": "skills/optimize-page/SKILL.md",
+      "role": "skill",
+      "capability": "optimize-page",
+      "disposition": "merge-capability",
+      "bytes": 14851,
+      "sha256": "a1be0de870e85de73f899d2bdb67bb4c97e26a7540a2c7aeea233b1a851cf59c",
+      "lines": 240
+    },
+    {
+      "path": "skills/schema-markup/SKILL.md",
+      "role": "skill",
+      "capability": "schema-markup",
+      "disposition": "merge-capability",
+      "bytes": 4423,
+      "sha256": "39569a331d33dbae0f6db2df9a467490402069f484339280f23cf39e1fa77d14",
+      "lines": 95
+    },
+    {
+      "path": "skills/seo-audit/SKILL.md",
+      "role": "skill",
+      "capability": "seo-audit",
+      "disposition": "merge-capability",
+      "bytes": 18734,
+      "sha256": "2baecc389fd676727655dabcf449d435ece20a3d8c7a2ca96d92387b7880f0dd",
+      "lines": 340
+    }
+  ]
+}

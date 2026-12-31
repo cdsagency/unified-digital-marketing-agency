@@ -1,0 +1,3322 @@
+[
+  {
+    "path": ".github/scripts/sync-skills.js",
+    "role": "script",
+    "skill": "",
+    "bytes": 6895,
+    "lines": 222,
+    "sha256": "57afeba5ae1a3d39691a2859966b4b79e82d4df6f2ad3f550a3090bef04244d4",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [
+      "fs",
+      "path"
+    ],
+    "functions": [
+      "parseFrontmatter",
+      "getSkillsWithMetadata",
+      "updateSkillCount",
+      "truncateDescription",
+      "generateSkillsTable",
+      "updateReadme",
+      "updateMarketplace",
+      "updatePluginVersion",
+      "main"
+    ],
+    "flags": [
+      "readFileSync(",
+      "writeFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "scripts/check-hidden-content.mjs",
+    "role": "script",
+    "skill": "",
+    "bytes": 14034,
+    "lines": 256,
+    "sha256": "a8de5c8619c7168f350676a1c1b85b3a2b48471052980324d98f6d10cc61e033",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "GITHUB_ACTIONS"
+    ],
+    "imports": [
+      "node:fs",
+      "node:path",
+      "node:url"
+    ],
+    "functions": [
+      "scanText",
+      "loadAllowlist",
+      "scanFile",
+      "main"
+    ],
+    "flags": [
+      "readFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "scripts/check-json-duplicates.mjs",
+    "role": "script",
+    "skill": "",
+    "bytes": 4863,
+    "lines": 137,
+    "sha256": "2ca3ad7c353fc4b961fac6cc76cbd628f5f48337eaf11945191e8592ccc1d37d",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [
+      "node:child_process",
+      "node:fs",
+      "node:path",
+      "node:url"
+    ],
+    "functions": [
+      "findDuplicateKeys",
+      "main"
+    ],
+    "flags": [
+      "execFileSync(",
+      "readFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "scripts/check-readme-badges.mjs",
+    "role": "script",
+    "skill": "",
+    "bytes": 3996,
+    "lines": 83,
+    "sha256": "4f9140b9d13f2af67482d7bd90649534f68a7461c3a1b41fefd5cd657a7286f8",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [
+      "node:fs",
+      "node:path",
+      "node:url"
+    ],
+    "functions": [],
+    "flags": [
+      "readFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "scripts/check-versions.mjs",
+    "role": "script",
+    "skill": "",
+    "bytes": 7846,
+    "lines": 161,
+    "sha256": "4dd83ee12288be29a204478f5ac7266a09abf140e20e2bf657b9194affa7d1fb",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [
+      "node:child_process",
+      "node:fs",
+      "node:path",
+      "node:url"
+    ],
+    "functions": [],
+    "flags": [
+      "execFileSync(",
+      "readFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "scripts/package_skills.py",
+    "role": "script",
+    "skill": "",
+    "bytes": 12034,
+    "lines": 224,
+    "sha256": "bf8e23aa90a9031bcdc4e082044f6af4bc1e25fec7d0eb0393281222a7216794",
+    "title": "Perplexity Computer custom skills: SKILL.md at the archive root, at most 100",
+    "description": "",
+    "headings": [
+      "Perplexity Computer custom skills: SKILL.md at the archive root, at most 100",
+      "files and 20 MB unzipped, description up to 1,024 characters (help center",
+      "article 13914413, checked 2026-10-27)."
+    ],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "git",
+      "sha256",
+      "metadata",
+      "replace_description",
+      "tree_files",
+      "build",
+      "main"
+    ],
+    "flags": [],
+    "parse": "valid_python_ast",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "scripts/sync-partners.mjs",
+    "role": "script",
+    "skill": "",
+    "bytes": 2909,
+    "lines": 79,
+    "sha256": "bc7162f60e6c6e3847e1cdd4ec7279186e1e18b5d583036ab3647e9d5f2c7fb0",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [
+      "node:fs",
+      "node:path",
+      "node:url"
+    ],
+    "functions": [],
+    "flags": [
+      "readFileSync(",
+      "writeFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "scripts/tool-awareness-eval.mjs",
+    "role": "script",
+    "skill": "",
+    "bytes": 6514,
+    "lines": 140,
+    "sha256": "7f02a0ad159cf7528d725b994a3c73c8769e2269dc478a3bed0c08a8580571fa",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [
+      "node:child_process",
+      "node:fs",
+      "node:os",
+      "node:path",
+      "node:url"
+    ],
+    "functions": [
+      "parseArgs",
+      "parseRun",
+      "scoreReply",
+      "summarize",
+      "runOne",
+      "main"
+    ],
+    "flags": [
+      "readFileSync(",
+      "spawn(",
+      "writeFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "scripts/trigger-eval.mjs",
+    "role": "script",
+    "skill": "",
+    "bytes": 10099,
+    "lines": 221,
+    "sha256": "ad54c1cecfb0a79de53b09a17e0d46e211853b1bdc8bdb7afc243474f02f3049",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [
+      "node:child_process",
+      "node:fs",
+      "node:os",
+      "node:path",
+      "node:url"
+    ],
+    "functions": [
+      "parseArgs",
+      "skillsInvoked",
+      "score",
+      "summarize",
+      "descriptionOf",
+      "residentChars",
+      "runOne",
+      "main"
+    ],
+    "flags": [
+      "readFileSync(",
+      "spawn(",
+      "writeFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "skills/ai-seo/scripts/check-ai-crawlers.mjs",
+    "role": "script",
+    "skill": "ai-seo",
+    "bytes": 20011,
+    "lines": 498,
+    "sha256": "48b77966cb2e12176d9168c03b3d2bfb53fc900ddec06c2dc5b53da5dd888e6a",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [
+      "node:fs",
+      "node:url"
+    ],
+    "functions": [
+      "normalizeTarget",
+      "parseArgs",
+      "parseRobotsTxt",
+      "robotsPatternMatches",
+      "evaluateBotAccess",
+      "classifyHttpResponse",
+      "fetchSnippet",
+      "selectBots",
+      "runAudit",
+      "formatReport",
+      "main"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/acuity-scheduling.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 3368,
+    "lines": 73,
+    "sha256": "803ac3687cd0c1b0aa2595c45c1b6482e88a0e0c8c673062d804bc43284b6b8e",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "isPlainObject",
+      "insideThisPage",
+      "idSeen",
+      "cleanText",
+      "onMessage"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/cal-com.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 5650,
+    "lines": 132,
+    "sha256": "bbb673890b353c5029d8130f052437e037ca4c0f7ce1d9cf5d6907763ce3caa5",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "trackFrame",
+      "scan",
+      "sourceIsTracked",
+      "isCalOrigin",
+      "isPlainObject",
+      "uidSeen",
+      "onMessage",
+      "start"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/calendly.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 4923,
+    "lines": 111,
+    "sha256": "b9dab516bc55fdfd1fed3bc0e9f488594e8a159fe40b63beb38895f47b9df779",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "trackFrame",
+      "scan",
+      "sourceIsTracked",
+      "resourceIdentity",
+      "pairSeen",
+      "onMessage",
+      "start"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/contact-form-7.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 3964,
+    "lines": 99,
+    "sha256": "154c1d776fe958c1e1df869b6533f068f3046fa987dbb94b9bbf9acfc2c10999",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "isContactForm7Form",
+      "validFormId",
+      "readFormId"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/divi-forms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 2657,
+    "lines": 52,
+    "sha256": "4edd76362677a979ef7854c1dee7406141617eb463ca58851816297c7f794522",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "inspect",
+      "observe",
+      "start"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/elementor-forms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 2013,
+    "lines": 52,
+    "sha256": "5d3c725ce0bc87455cccf69d93cfb9a2941c1f0dab522de683242ab4ad8aa7f6",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "formFrom",
+      "formId",
+      "onSuccess",
+      "hook"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/file-download.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 3230,
+    "lines": 94,
+    "sha256": "531bfa6201f5f4696e16a1db20c45e2fcedfcdd831cf292d258a06a9538ab2c8",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "extensionOf",
+      "fileNameOf",
+      "handleClick"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/fluent-forms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 4407,
+    "lines": 101,
+    "sha256": "aca359b50acdc6deb3fe0cea43604098bef8adfaa05dff19b285cb143f6b806c",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "isForm",
+      "asForm",
+      "notify",
+      "submit",
+      "resolve",
+      "responseFor",
+      "alreadySeen",
+      "success",
+      "hook"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/formidable-forms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 8414,
+    "lines": 210,
+    "sha256": "d47c13b4be4f68b3ff743c560f47569878b033406d68b49ca89b2ac63bdb821e",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "safeId",
+      "formId",
+      "wrapperFor",
+      "hasNode",
+      "hasRejectionMarker",
+      "hasSuccessMarker",
+      "responseWasHandled",
+      "push",
+      "emitAccepted",
+      "onAjaxSuccess",
+      "hookJquery",
+      "readMarker",
+      "processNativeMessage",
+      "getAttempt",
+      "disarmAttempt",
+      "armNativeMessageAttempt"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/forminator.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 3164,
+    "lines": 63,
+    "sha256": "8791b19a667b5dd9ec5ae3e13f344deefe5976004fdba4cd81c8c5df061b1faa",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "isForm",
+      "notify",
+      "submit",
+      "success",
+      "and",
+      "nativeConfirmations",
+      "watchNative",
+      "hook"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/framer-forms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 3990,
+    "lines": 94,
+    "sha256": "7d0ca007cd3d2bfae6465b6a96a646d3a1835b876a0fe22df6b1dc68f8125a48",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "isFramerForm",
+      "notify",
+      "remember",
+      "finish"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/generic-ajax-form.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 6069,
+    "lines": 165,
+    "sha256": "9b6098a0a89c5eb81766bbd8ac4d1f7f3186d8877b84b587373102a7296c2934",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "fire",
+      "isHidden",
+      "hasVisibleError",
+      "looksLikeSuccess",
+      "watch",
+      "stop",
+      "evaluate",
+      "handleSubmit"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/gravity-forms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 13094,
+    "lines": 232,
+    "sha256": "e6a090d8c1647da9df43a6f6da88c6c497683ef1b4af746a4ab4a5a06cc033a9",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "isGravityForm",
+      "getFormId",
+      "isAjaxForm",
+      "isNodeHidden",
+      "hasVisibleValidationErrors",
+      "safeFormId",
+      "hasServerRejectionMarkers",
+      "hasConfirmationMessage",
+      "forget",
+      "discardNotice",
+      "emitConfirmed",
+      "fireLegacy",
+      "attempt",
+      "acceptedIframe",
+      "hook",
+      "confirmationNode",
+      "deferred"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/hubspot-forms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 6921,
+    "lines": 160,
+    "sha256": "ecde2f6d6507a834920de99abf7ae8f78cfdd981d9f03e79dc2b9145962e3071",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "fireConversion",
+      "claimLegacyEvent",
+      "releaseLegacyEvent",
+      "hubspotFormsApi",
+      "handleSubmissionSuccess",
+      "isTrustedOrigin",
+      "handleMessage"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/jotform.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 1465,
+    "lines": 30,
+    "sha256": "72321c0cdbac4995e6752741da7afd91c96d1b2ec486a7469b93fef20f1bdff5",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/ninja-forms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 6058,
+    "lines": 152,
+    "sha256": "930eeddc2988762a402d8047d61bb220347eed44065088123646d8e8c567f0be",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "ownDataValue",
+      "emptyErrors",
+      "positiveIntegerId",
+      "canonicalFormId",
+      "inspectResponse",
+      "handleSubmitResponse",
+      "hookNfRadio"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/phone-click.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 2870,
+    "lines": 69,
+    "sha256": "502a1bc554579c36becc08b455c806adec82ca01d43d8d73b1251ab24a513870",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "normalise",
+      "handleClick"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/squarespace-forms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 15690,
+    "lines": 426,
+    "sha256": "ce2b494dfb658077d16952219e5057e86b097a730826567d451cc77e275fedae",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "now",
+      "hasToken",
+      "isConnected",
+      "blockFor",
+      "isSquarespaceForm",
+      "formIdentity",
+      "honeypotFilled",
+      "submitButtonOf",
+      "pageOrigin",
+      "isSaveEntry",
+      "prune",
+      "allSaveEntries",
+      "saveEntriesSince",
+      "saveOwnershipAmbiguous",
+      "statusOf",
+      "findWatcher",
+      "removeWatcher",
+      "dropStaleWatchers",
+      "createWatcher",
+      "markers",
+      "redirectConfigured",
+      "cleanup",
+      "fire",
+      "domConfirmsSuccess",
+      "check",
+      "onPageHide",
+      "pageHideCheck",
+      "onResourceEntries",
+      "handleSubmit"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/tally.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 7668,
+    "lines": 165,
+    "sha256": "2d8e1d098455a371d93870fe195e1ef2ece84b60bf7a92d2867eab9f8421686e",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "isWs",
+      "skipWs",
+      "stringEnd",
+      "skipValue",
+      "readStringValue",
+      "readMetadataObject",
+      "readEnvelope",
+      "isTallyOrigin",
+      "frameFormId",
+      "renderedFrameFormId"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/thank-you-page.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 4430,
+    "lines": 119,
+    "sha256": "25f24c9c94e0f48dcd4e877045c224a6d2a7bcbd2f748bcf40a8354caf5396cf",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "isRepeatPageLoad",
+      "matches",
+      "check",
+      "wrapHistory"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/typeform.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 5080,
+    "lines": 145,
+    "sha256": "72263000329964dbc4be312d447fd54c3c521cba112348db276c61b82d88487b",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "isSafeId",
+      "hasFormPath",
+      "isTypeformFrame",
+      "track",
+      "scan",
+      "trackedSourceForForm",
+      "ownDataValue",
+      "onMessage"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/webflow-forms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 3245,
+    "lines": 55,
+    "sha256": "70147fe014e39af513f664c1c687b0e0d62c8513cce82f73794eb98c881b4200",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "isForm",
+      "notify",
+      "visible",
+      "emit",
+      "submit",
+      "stop",
+      "check"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/wix-forms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 7145,
+    "lines": 230,
+    "sha256": "59dd95eee0a031e2bef15fcec0d0f8e26c0af2c4c16e7c9a222d7ba6b487cd45",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "fireConversion",
+      "isNewWixForm",
+      "findWatcher",
+      "findNewFormRoot",
+      "classifySuccessNode",
+      "isNodeHidden",
+      "isConcealed",
+      "watchForSuccess",
+      "startTimer",
+      "refresh",
+      "cleanup",
+      "fire",
+      "noteEvidence",
+      "onMutations",
+      "handleClick",
+      "discardMethod2"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/wix-scheduling.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 2722,
+    "lines": 78,
+    "sha256": "d91348c7ab1c0f6de78ca63ea9743fdfc38de591e3871ead591ad17ff107a4ba",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "isBookingsItem",
+      "orderIdOf",
+      "onWixEvent",
+      "register"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/wpforms.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 8797,
+    "lines": 196,
+    "sha256": "e19be843ea2a44204b0e4382902f2571349f7596d7bb22bdc11caa2195ca15ed",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "formId",
+      "confirmationNode",
+      "markConfirmationSeen",
+      "push",
+      "emitConfirmed",
+      "discardAdapterSnapshot",
+      "storePending",
+      "takePending",
+      "hasVisibleErrors",
+      "processNativeVerdict",
+      "cleanup",
+      "onPageHide",
+      "markEventSeen",
+      "markRedirectEvent",
+      "hookWpformsEvents",
+      "ready"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/assets/snippets/ws-form.js",
+    "role": "asset",
+    "skill": "conversion-tracking",
+    "bytes": 2346,
+    "lines": 55,
+    "sha256": "fe61749515891e2bd6e32b84bb25ab0845d71b07d3ede81ca9382db252b60662",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "unwrap",
+      "onAcceptedSubmit",
+      "hook"
+    ],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "retain optional; validate deployable assets and require client consent"
+  },
+  {
+    "path": "skills/conversion-tracking/scripts/build_recipe.py",
+    "role": "script",
+    "skill": "conversion-tracking",
+    "bytes": 11107,
+    "lines": 223,
+    "sha256": "5024e952becb54eaa1f12e086473aaa93c624cf8c63debf07f83bc802d580bf2",
+    "title": "(pattern, human description) per kind of ID. Kept strict on purpose, so most",
+    "description": "",
+    "headings": [
+      "(pattern, human description) per kind of ID. Kept strict on purpose, so most",
+      "formats are safe inside any quoted or unquoted JavaScript literal. The",
+      "Microsoft event action allows spaces, - and . too, and it is only ever used",
+      "inside a quoted string in Custom HTML, where js_escape applies."
+    ],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "fail",
+      "validated",
+      "js_escape",
+      "substitute",
+      "leftover_tokens",
+      "main",
+      "require",
+      "event_name"
+    ],
+    "flags": [],
+    "parse": "valid_python_ast",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "skills/conversion-tracking/scripts/check_recipes.py",
+    "role": "script",
+    "skill": "conversion-tracking",
+    "bytes": 3246,
+    "lines": 89,
+    "sha256": "47fbf50c39c906e9fe60e25cbef582137fe935fa2808dadfa7bcfd19c7774fa9",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [],
+    "functions": [
+      "expected_html",
+      "html_param",
+      "main"
+    ],
+    "flags": [],
+    "parse": "valid_python_ast",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "skills/cro/scripts/screen-counts.mjs",
+    "role": "script",
+    "skill": "cro",
+    "bytes": 6132,
+    "lines": 135,
+    "sha256": "a7989617c4d5ed79b98c36b86f19c34428f99fb865e3ce0f161b9e381a5f2855",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [],
+    "imports": [
+      "node:fs"
+    ],
+    "functions": [
+      "trimEdges",
+      "countScreen",
+      "report",
+      "main"
+    ],
+    "flags": [
+      "readFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "skills/reverse-engineer-marketing/scripts/teardown.mjs",
+    "role": "script",
+    "skill": "reverse-engineer-marketing",
+    "bytes": 107603,
+    "lines": 1907,
+    "sha256": "086d8c37d84cd028f4c357215cb62b49c68d3bbae468c6ba9f37f012c839aabf",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "GH_TOKEN",
+      "GITHUB_TOKEN",
+      "SCRAPECREATORS_API_KEY",
+      "SEC_USER_AGENT"
+    ],
+    "imports": [
+      "node:dns",
+      "node:fs",
+      "node:http",
+      "node:https",
+      "node:net",
+      "node:stream",
+      "node:url",
+      "node:zlib"
+    ],
+    "functions": [
+      "scriptSurface",
+      "linkSurface",
+      "detectTools",
+      "detectLinkedTools",
+      "detectDns",
+      "parseCertificates",
+      "filterSubdomains",
+      "extractHero",
+      "countLocs",
+      "localeOf",
+      "pathFamily",
+      "parseCsv",
+      "toCsv",
+      "fillMonths",
+      "growthSeries",
+      "windowLift",
+      "ranks",
+      "spearman",
+      "analyzeMoves",
+      "moveKey",
+      "diffMoves",
+      "adLibraryLinks",
+      "posInt",
+      "ipv6Groups",
+      "isPublicAddress",
+      "guardedLookup",
+      "readCapped",
+      "safeGet",
+      "get",
+      "decodeSitemap",
+      "sitemapUrls",
+      "waybackMonthly",
+      "cmdSite",
+      "cmdStack",
+      "cmdHistory",
+      "cmdHero",
+      "cmdDns",
+      "cmdSubdomains",
+      "cmdSitemapGrowth",
+      "scAdsRequests",
+      "cmdScAds",
+      "schemaTypes",
+      "free",
+      "schedule",
+      "detectIndustry",
+      "extractPhones",
+      "utmTestUrls",
+      "optimizelyNames",
+      "growthbookKeys",
+      "summarizeGrowthbook",
+      "edgarDocUrl",
+      "monthRanges",
+      "getPageOrArchive",
+      "getJson",
+      "cmdDetect",
+      "cmdShopify",
+      "cmdExperiments",
+      "cmdPhones",
+      "cmdFilings",
+      "cmdCfpb",
+      "cmdFdic",
+      "atsFromHtml",
+      "atsUrl",
+      "normalizeJobs",
+      "jobFunction",
+      "toolsInText",
+      "summarizeJobs",
+      "findJobBoard",
+      "cmdJobs",
+      "parseAppleReviews",
+      "reviewTerms",
+      "reviewStats",
+      "cmdReviews",
+      "npmRanges",
+      "monthlyFromDaily",
+      "starCurve",
+      "githubStars",
+      "cmdAdoption",
+      "compareMatrix",
+      "profileDomain",
+      "cmdCompare",
+      "cmdMoves",
+      "cmdDiff",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch(",
+      "readFileSync(",
+      "writeFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "tools/clis/activecampaign.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 18047,
+    "lines": 483,
+    "sha256": "d2b0a37595bdd833e3a31f966297613cf58aa093086200046f6b126d3bdf8055",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "ACTIVECAMPAIGN_API_KEY",
+      "ACTIVECAMPAIGN_API_URL"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "centsArg",
+      "parseArgs",
+      "contactFieldValues",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/adobe-analytics.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 5380,
+    "lines": 175,
+    "sha256": "bcc37a856ac8dc45660c54534a078461dcd427472381041ca4cd752bf573f572",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "ADOBE_ACCESS_TOKEN",
+      "ADOBE_CLIENT_ID",
+      "ADOBE_COMPANY_ID"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/ahrefs.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8610,
+    "lines": 226,
+    "sha256": "4ca2ecf7396678222f99ecffc2026d7e35236ad826d8be0e91ad66103f37b111",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "AHREFS_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "reportDate",
+      "reportSelect",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/airops.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 4694,
+    "lines": 148,
+    "sha256": "1c7d5b32d40e8ed00358e8d08239fc31c800213974a0427e2a676b3c3a9ec7a2",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "AIROPS_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/amplitude.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 9242,
+    "lines": 247,
+    "sha256": "0222d9037ca3ca36f3a01a67c757678eeebe0c1603a5e15ae92e8d4b96adf54f",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "AMPLITUDE_API_KEY",
+      "AMPLITUDE_SECRET_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "ingestApi",
+      "queryApi",
+      "parseArgs",
+      "isObject",
+      "jsonArg",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/apollo.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 6280,
+    "lines": 169,
+    "sha256": "ed081e2b32dadfa364a5259f603addc474df5c8beb2dae424d8ad5c562d78a49",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "APOLLO_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "employeeRanges",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/beehiiv.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 9966,
+    "lines": 266,
+    "sha256": "9c2f3fa5199b2b56b7961c29b3abaf907673c0a6b586a9f9cfc4c639dd77efa5",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "BEEHIIV_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "booleanArg",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/brevo.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 14760,
+    "lines": 391,
+    "sha256": "8346be74143211bac54ddcfd8e46b1f80347c628a7ea1bf4e5ea8f9709e9de48",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "BREVO_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "contactSuppression",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/buffer.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 10638,
+    "lines": 283,
+    "sha256": "33a37ccca3c66ce720f678917a880220809bb8ed671268929d13d85a6c7dc5fd",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "BUFFER_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "apiJson",
+      "parseArgs",
+      "booleanFlag",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/calendly.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 10551,
+    "lines": 273,
+    "sha256": "7caab7a5b569a78507486b39a50a4a651901ff193f31fdc75d9faa3a6682d10d",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "CALENDLY_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/clay.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 7254,
+    "lines": 213,
+    "sha256": "7cbadfe880108253b7f67b769e83942d2d7b908f864169447c6d16ec6b70eba6",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "CLAY_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "intArg",
+      "jsonArg",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/clearbit.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 5563,
+    "lines": 177,
+    "sha256": "555aa1ed2329130346541470a41eacb5b102fd7f8dd8859621dd5809fda6e612",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "CLEARBIT_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/cloro.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 4947,
+    "lines": 144,
+    "sha256": "72f5d9100747069eba17dd5cf8bebe929d404818f951880a6b51b8f53f5d80f9",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "CLORO_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "parseArgs",
+      "requestSignal",
+      "api",
+      "countryCode",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/close.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 9900,
+    "lines": 281,
+    "sha256": "b4ea5eb0e4f50477e1a93b3683342f34d734009f18c454c752eed3f478d0a43d",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "CLOSE_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "addPagination",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/coupler.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 5740,
+    "lines": 187,
+    "sha256": "9a9138a43cf163427e6e08bc23e1c655b956d935bb2a0f69dbe84c582bbdf3e8",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "COUPLER_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/crossbeam.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 6463,
+    "lines": 215,
+    "sha256": "b2d761678f7e72f57d2f923de216749a3eec357c224a3d6dbf0023b08849ec62",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "CROSSBEAM_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/customer-io.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8911,
+    "lines": 240,
+    "sha256": "092ef6f6d6649bd89169aa0d58ba511576aa62a4aeea9357a4d253b045028474",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "CUSTOMERIO_API_KEY",
+      "CUSTOMERIO_APP_KEY",
+      "CUSTOMERIO_REGION",
+      "CUSTOMERIO_SITE_ID"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "trackApi",
+      "appApi",
+      "parseArgs",
+      "objectData",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/dataforseo.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 10606,
+    "lines": 298,
+    "sha256": "953ac41583c8e42fb4fa4ea72aa5b16a9156a6344e2439504d139533373b8172",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "DATAFORSEO_LOGIN",
+      "DATAFORSEO_PASSWORD"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "keywordList",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/demio.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 4917,
+    "lines": 163,
+    "sha256": "57cc4dbca1a11180fb82ebc449c8be2e573e75450a5ab06cef4e47527ec1ef99",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "DEMIO_API_KEY",
+      "DEMIO_API_SECRET"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/dub.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 6055,
+    "lines": 180,
+    "sha256": "e0b27f183d95d40de2ad9eb8f66075dc0ab359541201d60fe18539566ad86a1a",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "DUB_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/exa.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 9901,
+    "lines": 231,
+    "sha256": "8982ed61c66de95c6761269cf4ca151e8c1cf92cce31c4c1f767967f665b8060",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "EXA_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "contentFlag",
+      "buildContents",
+      "buildResearch",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/firecrawl.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 5778,
+    "lines": 168,
+    "sha256": "0a398ce97095de330d1cc00e46e4d0e59fab26ed1e24200bd3761f90c9b2f453",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "FIRECRAWL_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "list",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/g2.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 6219,
+    "lines": 200,
+    "sha256": "7a101f7e797efe0a47b54da7e26be975291d3fc4e8b399c98c9449ba402f20b6",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "G2_API_TOKEN"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/ga4.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8437,
+    "lines": 232,
+    "sha256": "84d65b5cb349059fc4a0e66019b9bf013deff6291275063b5e07122f688ce7c9",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "GA4_ACCESS_TOKEN"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "mpApi",
+      "parseArgs",
+      "reportInteger",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/github-prospects.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 10477,
+    "lines": 279,
+    "sha256": "5864d8795df4df20f9715555eb201b201fed4463d667867f48bdd1b96f7bdaf3",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "GITHUB_TOKEN"
+    ],
+    "imports": [],
+    "functions": [
+      "parseArgs",
+      "requestSignal",
+      "api",
+      "paginate",
+      "getUser",
+      "matchesFilter",
+      "enrichUsers",
+      "toCSV",
+      "parseRepo",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/goanyapi.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 11433,
+    "lines": 330,
+    "sha256": "1cd580e3e80e426de714c4a20b54dccf97b2613ad264be455ad73847ea01aa19",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "GOANYAPI_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "str",
+      "int",
+      "bool",
+      "dispatch",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/google-ads.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8179,
+    "lines": 228,
+    "sha256": "598c31dce4b5e5854c216cd54c344833cca72779bb78af92403e258a94b34217",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "GOOGLE_ADS_CUSTOMER_ID",
+      "GOOGLE_ADS_DEVELOPER_TOKEN",
+      "GOOGLE_ADS_LOGIN_CUSTOMER_ID",
+      "GOOGLE_ADS_TOKEN"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "gaql",
+      "dollarsToMicros",
+      "parseArgs",
+      "dateFilter",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/google-search-console.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8250,
+    "lines": 226,
+    "sha256": "f5ab3da7a541d633240d3a4dcb907d0d1060db4c9250279433b65cfe9c93ca4c",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "GSC_ACCESS_TOKEN"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "getDefaultDates",
+      "pageInteger",
+      "buildDimensionFilterGroups",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/hotjar.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 5767,
+    "lines": 184,
+    "sha256": "f0df60f6c3a7ad18cd60129fa17b38482da7b4322093af45facd8a5ffbb79fad",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "HOTJAR_CLIENT_ID",
+      "HOTJAR_CLIENT_SECRET"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "getToken",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/hunter.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 9328,
+    "lines": 276,
+    "sha256": "298ec52413170c5f1b4b6ba59aeb6b5d7c3e719356ae30d7391c4b85655f2fb5",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "HUNTER_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "addPagination",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/instantly.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 12957,
+    "lines": 314,
+    "sha256": "6e16118b4aeac58c3e132acc9f2b20ed4ee9947bf9463d1766b9c1a8766e76dd",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "INSTANTLY_API_KEY"
+    ],
+    "imports": [
+      "node:fs"
+    ],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "query",
+      "list",
+      "target",
+      "main"
+    ],
+    "flags": [
+      "fetch(",
+      "readFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/intercom.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 16388,
+    "lines": 439,
+    "sha256": "a579800bba51c5af9ed28e1d81b05cd00d2983ddc546989a7172614b89f3b17d",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "INTERCOM_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/keywords-everywhere.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 6753,
+    "lines": 209,
+    "sha256": "01cb0f5eb0f0a14b9bc930aab780c61ba967892f482dc8ffc0e3e5d86887d3c5",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "KEYWORDS_EVERYWHERE_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "suggestionBody",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/kit.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 9231,
+    "lines": 261,
+    "sha256": "d98d5f08969c83dd4548bfb58c490a1bff7adc9b20da39b92958773d124760ba",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "KIT_API_KEY",
+      "KIT_API_SECRET"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "requireFieldObject",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/klaviyo.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 14093,
+    "lines": 383,
+    "sha256": "8d3e3e06abe36e9c7a1884181345735adf30b63285e36b9b9ab3243dceb9ef08",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "KLAVIYO_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/lemlist.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8645,
+    "lines": 239,
+    "sha256": "889b4c4f11f8910431565f52bf76e3822e76296b50b70cb3efd027cbbc05774d",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "LEMLIST_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/linkedin-ads.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8555,
+    "lines": 212,
+    "sha256": "2deff0d8e0cae4638dcd2a1420a84c44bc0b10e7018a438149d6ac8fe0d32c72",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "LINKEDIN_ACCESS_TOKEN",
+      "LINKEDIN_API_VERSION"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "parseDate",
+      "dateRange",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/livestorm.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 10508,
+    "lines": 306,
+    "sha256": "c536169a88953fbed225bfd561dacdd19272c6a3a6e9b90e809b7e6e3ba980e2",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "LIVESTORM_API_TOKEN"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/mailchimp.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8594,
+    "lines": 244,
+    "sha256": "c98be74f467af197337c91cf1a1139c42903abb1995e913d4b324220c0fc5b86",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "MAILCHIMP_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/mention-me.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 5799,
+    "lines": 175,
+    "sha256": "e3f18ea5e3f1c7f54cc0267c7fb4561f3dac5940f5c0463ae777fb2d84d3a2b3",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "MENTIONME_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/meta-ads.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 7475,
+    "lines": 208,
+    "sha256": "1225cda16e17a9990b8a4fa71d26e44b7dc079697c1dbe5bf596487e806b1b4d",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "META_ACCESS_TOKEN",
+      "META_AD_ACCOUNT_ID",
+      "META_API_VERSION"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "getAccountId",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/mixpanel.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 10573,
+    "lines": 287,
+    "sha256": "c71036e7102c2ff8f3ebebdd0692283543aed65b68bf206dcedaf80a464252f0",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "MIXPANEL_API_KEY",
+      "MIXPANEL_PROJECT_SECRET",
+      "MIXPANEL_REGION",
+      "MIXPANEL_SECRET",
+      "MIXPANEL_TOKEN"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "ingestApi",
+      "queryAuth",
+      "queryApi",
+      "queryApiPost",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/onesignal.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 10884,
+    "lines": 283,
+    "sha256": "4e06ceec701243214909ac4a9cace4b6ea5c0b7423d207c2f2b56e16c2676c33",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "ONESIGNAL_APP_ID",
+      "ONESIGNAL_REST_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/optimizely.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8966,
+    "lines": 251,
+    "sha256": "2e57973c17c17f623712ce3d61e2ccc2a2fd18538396bee288f3e145e7809182",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "OPTIMIZELY_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/outreach.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8867,
+    "lines": 260,
+    "sha256": "c8d579d6bb2f569a45cbc4dcd152053be33021e822c7173ea0e0fbb10bb0fc58",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "OUTREACH_ACCESS_TOKEN"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "paginationParams",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/paddle.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 16177,
+    "lines": 421,
+    "sha256": "2e3058b55d88cc5d1398d1d9853b5ce407d45303e02a7ef57f6ca92674c54042",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "PADDLE_API_KEY",
+      "PADDLE_SANDBOX"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "buildQuery",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/parallel.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 9033,
+    "lines": 184,
+    "sha256": "28f7ef09b5bc223762ab0292e9b1b6afbfce0ac466e08a8be0b4d9b9388d849f",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "PARALLEL_API_KEY",
+      "PARALLEL_DISABLED"
+    ],
+    "imports": [],
+    "functions": [
+      "parseArgs",
+      "readRpc",
+      "line",
+      "checkRpc",
+      "main",
+      "request"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/partnerstack.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 14928,
+    "lines": 400,
+    "sha256": "2de77a1d0048995bd7222ce13077f2636103f299627b498439d03b11cd721ca8",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "PARTNERSTACK_PUBLIC_KEY",
+      "PARTNERSTACK_SECRET_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "buildQuery",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/pendo.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 7655,
+    "lines": 246,
+    "sha256": "692cf44c3f4a5e5eabe6cbc7c7124bf7a620e0296dc3776e0c607455b8f78304",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "PENDO_INTEGRATION_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/plausible.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 10908,
+    "lines": 289,
+    "sha256": "c7ccdfd3ce90172f8afdb698360bba5dbed38a44f99b8f477289a6afc92aa2ed",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "PLAUSIBLE_API_KEY",
+      "PLAUSIBLE_BASE_URL"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "statsDateRange",
+      "sitesPagination",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/postmark.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 15968,
+    "lines": 414,
+    "sha256": "75dfc1bddb57c4e5f7fd285d5ffa34cb950564658ce4f1ca0e4ce0b003d8ce44",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "POSTMARK_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "booleanArg",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/rankparse.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 7182,
+    "lines": 210,
+    "sha256": "3df2526a98872d5ce6d14c436a0751f4dba7451173862f0c6f67efd02e0d6490",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "RANKPARSE_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "requireDomain",
+      "requireUrl",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/resend.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 16239,
+    "lines": 429,
+    "sha256": "949b76224b5ba5b819ca89dd7cfc3e4febf83c7e257cfa3c0c783e41aacace5e",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "RESEND_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "booleanArg",
+      "idempotencyHeaders",
+      "listQuery",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/rewardful.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 6564,
+    "lines": 192,
+    "sha256": "afbf9b8c5232ad50252a292451971609a7358f1b3ca522c36bed3a458deb1240",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "REWARDFUL_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "collectionParams",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/savvycal.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 9174,
+    "lines": 248,
+    "sha256": "9bb6753d058ac8d73407a731cb2f65735ee3d8ab77d3e8222052571758246c67",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "SAVVYCAL_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/searchapi.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8337,
+    "lines": 195,
+    "sha256": "e37d10256c3ae2f1640e5ad6ecd3919382567e448575f44d2e8060b16deee736",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "SEARCHAPI_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "parseArgs",
+      "requestSignal",
+      "dropInlineImages",
+      "api",
+      "baseParams",
+      "numParam",
+      "enumParam",
+      "priceParam",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/segment.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8797,
+    "lines": 243,
+    "sha256": "54a98d433b4a7b705bf43c45cf8a70da4904cabb196fdf7ee4f99a51cb276d09",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "SEGMENT_ACCESS_TOKEN",
+      "SEGMENT_WRITE_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "trackApi",
+      "profileApi",
+      "parseArgs",
+      "eventIdentity",
+      "withDeliveryMetadata",
+      "requireObject",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/semrush.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 7919,
+    "lines": 244,
+    "sha256": "f9c3aeb78d67b5add3f2f87b29c4a7f47dc12a256a0f2626f8cf5c8273a26844",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "SEMRUSH_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "parseCSV",
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/sendgrid.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 8132,
+    "lines": 231,
+    "sha256": "d1aae85b193fda512631e0b6f4f0fe1fad5ff6e726bb5fd04c94022b41de2d2f",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "SENDGRID_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/similarweb.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 10284,
+    "lines": 228,
+    "sha256": "4ecdd35c68373f301dc4445f3ea4d7e778e44c8b2c7992dde172f791ff88423c",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "SIMILARWEB_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/snov.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 11291,
+    "lines": 303,
+    "sha256": "737a4fffe434690c22091aa606729e27d4ed05f9f42bb948c7383b7eb6a3a6fa",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "SNOV_CLIENT_ID",
+      "SNOV_CLIENT_SECRET"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "getToken",
+      "api",
+      "parseArgs",
+      "domainTaskPath",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/supermetrics.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 6807,
+    "lines": 208,
+    "sha256": "21342e487033d0f7325ccd2f078c06b70eecce3354f00454207e05b05fbc6a08",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "SUPERMETRICS_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/tapline.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 3233,
+    "lines": 105,
+    "sha256": "1e75742784d050575683e3e9029f5dfdae165592193d7683868467729bec3bc9",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "TAPLINE_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "parseArgs",
+      "requestSignal",
+      "api",
+      "selectPeakSegments",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/tiktok-ads.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 7510,
+    "lines": 211,
+    "sha256": "ff54be8d502bd6f158824b581c61342dd4e845a261ea839f4a0db15d0642f0a7",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "TIKTOK_ACCESS_TOKEN",
+      "TIKTOK_ADVERTISER_ID"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "getAdvertiserId",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/tolt.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 6524,
+    "lines": 171,
+    "sha256": "287429241f060a82263625953da9654ad7235e3359a6f52e4c5dd344336266f5",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "TOLT_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "listParams",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/truelist.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 6824,
+    "lines": 182,
+    "sha256": "621c1400432d4ed8b5d1867bcfd1737b29afb3cf8c2bcb7bb8b4174c7de910b6",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "TRUELIST_API_KEY"
+    ],
+    "imports": [
+      "node:fs",
+      "node:path"
+    ],
+    "functions": [
+      "api",
+      "parseArgs",
+      "query",
+      "readEmails",
+      "main"
+    ],
+    "flags": [
+      "fetch(",
+      "readFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/trustpilot.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 12266,
+    "lines": 303,
+    "sha256": "16c68ff1c7c766f83033e5cf0d05207e26ee8586d52ad151e9a5b194e30f25fe",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "TRUSTPILOT_API_KEY",
+      "TRUSTPILOT_API_SECRET",
+      "TRUSTPILOT_BUSINESS_UNIT_ID"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "getAccessToken",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/typeform.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 10163,
+    "lines": 286,
+    "sha256": "71b746814ab4311386713a5c9190e12456bc06f252de74fbfebf116b6005dd6b",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "TYPEFORM_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/wistia.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 9914,
+    "lines": 273,
+    "sha256": "6789ce7951ddca67a43c1192ffbaa9cd702e2f0b4d60d851d9d78980fdee422a",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "WISTIA_API_KEY"
+    ],
+    "imports": [
+      "fs"
+    ],
+    "functions": [
+      "requestSignal",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch(",
+      "readFileSync("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/zapier.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 4941,
+    "lines": 170,
+    "sha256": "efe8bd41f896ec2780fa55cdf803f40937cbaba6ebd8434836a1b60048f8dff9",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "ZAPIER_API_KEY"
+    ],
+    "imports": [],
+    "functions": [
+      "requestSignal",
+      "api",
+      "webhookPost",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "tools/clis/zoominfo.js",
+    "role": "api-cli",
+    "skill": "",
+    "bytes": 9089,
+    "lines": 261,
+    "sha256": "aaf7f3b35adaea0fdd5639819b18b10a0d48785ad86d9b6a2ad9d8a3f1d4b6ee",
+    "title": "",
+    "description": "",
+    "headings": [],
+    "environment": [
+      "ZOOMINFO_ACCESS_TOKEN",
+      "ZOOMINFO_CLIENT_ID",
+      "ZOOMINFO_PASSWORD",
+      "ZOOMINFO_PRIVATE_KEY",
+      "ZOOMINFO_USERNAME"
+    ],
+    "imports": [
+      "node:crypto"
+    ],
+    "functions": [
+      "requestSignal",
+      "authenticate",
+      "api",
+      "parseArgs",
+      "main"
+    ],
+    "flags": [
+      "fetch("
+    ],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "optional quarantined adapter; require least privilege and per-action authorization"
+  },
+  {
+    "path": "validate-skills-official.sh",
+    "role": "script",
+    "skill": "",
+    "bytes": 4350,
+    "lines": 148,
+    "sha256": "dbc88ebddc8248a01ed56e627ed76efb916c295f551d4a986fc7eae1995f24a0",
+    "title": "Validation script using official skills-ref library",
+    "description": "",
+    "headings": [
+      "Validation script using official skills-ref library",
+      "https://github.com/agentskills/agentskills/tree/main/skills-ref",
+      "Works on Unix (bash/zsh) and on Windows under Git Bash, where venvs use",
+      ".venv/Scripts instead of .venv/bin and `python3` is often not on PATH.",
+      "Find a usable Python interpreter. On Windows, `python`/`python3` are often",
+      "non-functional Microsoft Store alias stubs even when `command -v` finds",
+      "them, so actually probe each candidate instead of trusting PATH lookup.",
+      "Locate a venv's activate script regardless of platform layout",
+      "Check if skills-ref is already installed",
+      "Activate the virtual environment if one exists; otherwise rely on a",
+      "user-site install already being on PATH (see fallback above).",
+      "Return to the original directory",
+      "Track results",
+      "Validate each skill"
+    ],
+    "environment": [],
+    "imports": [],
+    "functions": [],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  },
+  {
+    "path": "validate-skills.sh",
+    "role": "script",
+    "skill": "",
+    "bytes": 6553,
+    "lines": 183,
+    "sha256": "f2ada67a8c4a06ed13bdfa65a17dba9f1250fcff93604400008382897395f886",
+    "title": "Colors for output",
+    "description": "",
+    "headings": [
+      "Colors for output",
+      "Directory to audit; overridable so regression tests can point at fixtures.",
+      "Validation rules from CLAUDE.md",
+      "REQUIRED: name, description",
+      "OPTIONAL: license, metadata",
+      "name: 1-64 chars, lowercase a-z, numbers, hyphens only, must match directory",
+      "description: 1-1024 chars with trigger phrases",
+      "SKILL.md: under 500 lines",
+      "Optional dirs: references/, scripts/, assets/"
+    ],
+    "environment": [],
+    "imports": [],
+    "functions": [],
+    "flags": [],
+    "parse": "not_json",
+    "json_keys": [],
+    "disposition": "static review; opt-in with safe interface, no automatic execution"
+  }
+]

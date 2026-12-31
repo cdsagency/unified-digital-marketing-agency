@@ -1,0 +1,1312 @@
+[
+  {
+    "id": "content-strategy",
+    "group": "content",
+    "primary": "library/marketingskills/skills/content-strategy/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/akii-seo-ai-search-optimizer/skills/content-strategy/SKILL.md"
+    ]
+  },
+  {
+    "id": "copy-editing",
+    "group": "content",
+    "primary": "library/marketingskills/skills/copy-editing/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "copywriting",
+    "group": "content",
+    "primary": "library/marketingskills/skills/copywriting/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/seo-geo/implement/content-writer/SKILL.md"
+    ]
+  },
+  {
+    "id": "image",
+    "group": "content",
+    "primary": "library/marketingskills/skills/image/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "video",
+    "group": "content",
+    "primary": "library/marketingskills/skills/video/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "ab-testing",
+    "group": "conversion",
+    "primary": "library/marketingskills/skills/ab-testing/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/ad/orchestrate/ad-test-designer/SKILL.md",
+      "library/aaron-marketing-skills/narrative/evaluate/message-test-designer/SKILL.md"
+    ]
+  },
+  {
+    "id": "churn-prevention",
+    "group": "conversion",
+    "primary": "library/marketingskills/skills/churn-prevention/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "cro",
+    "group": "conversion",
+    "primary": "library/marketingskills/skills/cro/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/ad/orchestrate/landing-experience-checker/SKILL.md",
+      "library/aaron-marketing-skills/influencer/report/landing-optimizer/SKILL.md"
+    ]
+  },
+  {
+    "id": "onboarding",
+    "group": "conversion",
+    "primary": "library/marketingskills/skills/onboarding/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "paywalls",
+    "group": "conversion",
+    "primary": "library/marketingskills/skills/paywalls/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "popups",
+    "group": "conversion",
+    "primary": "library/marketingskills/skills/popups/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "signup",
+    "group": "conversion",
+    "primary": "library/marketingskills/skills/signup/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "cold-email",
+    "group": "email",
+    "primary": "library/marketingskills/skills/cold-email/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/email/deliver/cold-outbound-sequencer/SKILL.md"
+    ]
+  },
+  {
+    "id": "deliverability-qa",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/setup/deliverability-qa/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "dynamic-content-personalizer",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/engage/dynamic-content-personalizer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "email-quality-auditor",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/deliver/email-quality-auditor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "email-render-builder",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/engage/email-render-builder/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "emails",
+    "group": "email",
+    "primary": "library/marketingskills/skills/emails/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/email/engage/email-creative-builder/SKILL.md",
+      "library/aaron-marketing-skills/email/nurture/email-sequence-designer/SKILL.md"
+    ]
+  },
+  {
+    "id": "inbox-placement-monitor",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/deliver/inbox-placement-monitor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "list-hygiene-monitor",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/setup/list-hygiene-monitor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "list-segment-builder",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/setup/list-segment-builder/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "newsletter-monetization-planner",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/nurture/newsletter-monetization-planner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "preference-frequency-manager",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/nurture/preference-frequency-manager/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "reactivation-specialist",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/nurture/reactivation-specialist/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "send-experiment-designer",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/deliver/send-experiment-designer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "sms",
+    "group": "email",
+    "primary": "library/marketingskills/skills/sms/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "subject-line-lab",
+    "group": "email",
+    "primary": "library/aaron-marketing-skills/email/engage/subject-line-lab/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "geo-optimizer",
+    "group": "geo",
+    "primary": "library/geo-optimizer-skill/SKILL.md",
+    "source": "geo-optimizer-skill",
+    "complements": [
+      "library/marketingskills/skills/ai-seo/SKILL.md",
+      "library/aaron-marketing-skills/seo-geo/implement/geo-content-optimizer/SKILL.md",
+      "library/akii-seo-ai-search-optimizer/skills/ai-visibility/SKILL.md",
+      "library/akii-seo-ai-search-optimizer/skills/llms-txt/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-geo",
+    "group": "geo",
+    "primary": "library/claude-seo/skills/seo-geo/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "channel-registry",
+    "group": "governance",
+    "primary": "library/aaron-marketing-skills/protocol/channel-registry/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "consent-registry",
+    "group": "governance",
+    "primary": "library/aaron-marketing-skills/protocol/consent-registry/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "creator-registry",
+    "group": "governance",
+    "primary": "library/aaron-marketing-skills/protocol/creator-registry/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "entity-registry",
+    "group": "governance",
+    "primary": "library/aaron-marketing-skills/protocol/entity-registry/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "launch-registry",
+    "group": "governance",
+    "primary": "library/aaron-marketing-skills/protocol/launch-registry/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "memory-management",
+    "group": "governance",
+    "primary": "library/aaron-marketing-skills/protocol/memory-management/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "narrative-registry",
+    "group": "governance",
+    "primary": "library/aaron-marketing-skills/protocol/narrative-registry/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "offer-claims-registry",
+    "group": "governance",
+    "primary": "library/aaron-marketing-skills/protocol/offer-claims-registry/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "audience-mapper",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/scout/audience-mapper/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "brief-generator",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/target/brief-generator/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "budget-optimizer",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/target/budget-optimizer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "campaign-planner",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/target/campaign-planner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "competitor-tracker",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/target/competitor-tracker/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "content-amplifier",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/activate/content-amplifier/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "contract-helper",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/activate/contract-helper/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "fit-scorer",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/scout/fit-scorer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "influencer-discovery",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/scout/influencer-discovery/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "influencer-marketing",
+    "group": "influencer",
+    "primary": "library/marketingskills/skills/influencer-marketing/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/influencer/activate/creator-content-auditor/SKILL.md"
+    ]
+  },
+  {
+    "id": "outreach-manager",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/activate/outreach-manager/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "performance-analyzer",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/report/performance-analyzer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "public-relations",
+    "group": "influencer",
+    "primary": "library/marketingskills/skills/public-relations/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/launch/mobilize/press-media-relations/SKILL.md"
+    ]
+  },
+  {
+    "id": "report-generator",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/report/report-generator/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "roi-calculator",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/report/roi-calculator/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "trend-spotter",
+    "group": "influencer",
+    "primary": "library/aaron-marketing-skills/influencer/scout/trend-spotter/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "community-launch-runner",
+    "group": "launch",
+    "primary": "library/aaron-marketing-skills/launch/mobilize/community-launch-runner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "early-access-designer",
+    "group": "launch",
+    "primary": "library/aaron-marketing-skills/launch/research/early-access-designer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "launch",
+    "group": "launch",
+    "primary": "library/marketingskills/skills/launch/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/launch/mobilize/launch-day-conductor/SKILL.md"
+    ]
+  },
+  {
+    "id": "launch-asset-packager",
+    "group": "launch",
+    "primary": "library/aaron-marketing-skills/launch/assemble/launch-asset-packager/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "launch-feedback-synthesizer",
+    "group": "launch",
+    "primary": "library/aaron-marketing-skills/launch/prove/launch-feedback-synthesizer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "launch-monitor",
+    "group": "launch",
+    "primary": "library/aaron-marketing-skills/launch/prove/launch-monitor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "launch-readiness-auditor",
+    "group": "launch",
+    "primary": "library/aaron-marketing-skills/launch/mobilize/launch-readiness-auditor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "launch-retro-analyzer",
+    "group": "launch",
+    "primary": "library/aaron-marketing-skills/launch/prove/launch-retro-analyzer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "launch-tier-planner",
+    "group": "launch",
+    "primary": "library/aaron-marketing-skills/launch/research/launch-tier-planner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "launch-window-planner",
+    "group": "launch",
+    "primary": "library/aaron-marketing-skills/launch/research/launch-window-planner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "message-house-builder",
+    "group": "launch",
+    "primary": "library/aaron-marketing-skills/launch/assemble/message-house-builder/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "momentum-planner",
+    "group": "launch",
+    "primary": "library/aaron-marketing-skills/launch/prove/momentum-planner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "ad-account-auditor",
+    "group": "paid",
+    "primary": "library/aaron-marketing-skills/ad/activate/ad-account-auditor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "ad-creative",
+    "group": "paid",
+    "primary": "library/marketingskills/skills/ad-creative/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/ad/orchestrate/ad-creative-builder/SKILL.md"
+    ]
+  },
+  {
+    "id": "ads",
+    "group": "paid",
+    "primary": "library/marketingskills/skills/ads/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "analytics",
+    "group": "paid",
+    "primary": "library/marketingskills/skills/analytics/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "attribution",
+    "group": "paid",
+    "primary": "library/marketingskills/skills/attribution/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/ad/scale/attribution-reconciler/SKILL.md"
+    ]
+  },
+  {
+    "id": "audience-segment-builder",
+    "group": "paid",
+    "primary": "library/aaron-marketing-skills/ad/research/audience-segment-builder/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "bid-strategy-planner",
+    "group": "paid",
+    "primary": "library/aaron-marketing-skills/ad/orchestrate/bid-strategy-planner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "budget-pacing-monitor",
+    "group": "paid",
+    "primary": "library/aaron-marketing-skills/ad/scale/budget-pacing-monitor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "campaign-architect",
+    "group": "paid",
+    "primary": "library/aaron-marketing-skills/ad/research/campaign-architect/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "conversion-tracking",
+    "group": "paid",
+    "primary": "library/marketingskills/skills/conversion-tracking/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/ad/activate/conversion-signal-qa/SKILL.md"
+    ]
+  },
+  {
+    "id": "conversion-value-mapper",
+    "group": "paid",
+    "primary": "library/aaron-marketing-skills/ad/activate/conversion-value-mapper/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "fatigue-frequency-manager",
+    "group": "paid",
+    "primary": "library/aaron-marketing-skills/ad/scale/fatigue-frequency-manager/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "paid-measurement-loop",
+    "group": "paid",
+    "primary": "library/aaron-marketing-skills/ad/scale/paid-measurement-loop/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "placement-exclusion-manager",
+    "group": "paid",
+    "primary": "library/aaron-marketing-skills/ad/activate/placement-exclusion-manager/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "product-feed-optimizer",
+    "group": "paid",
+    "primary": "library/aaron-marketing-skills/ad/research/product-feed-optimizer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "search-term-miner",
+    "group": "paid",
+    "primary": "library/aaron-marketing-skills/ad/research/search-term-miner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "aso",
+    "group": "seo",
+    "primary": "library/marketingskills/skills/aso/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "broken-links",
+    "group": "seo",
+    "primary": "library/akii-seo-ai-search-optimizer/skills/broken-links/SKILL.md",
+    "source": "akii-seo-ai-search-optimizer",
+    "complements": []
+  },
+  {
+    "id": "content-gap-analysis",
+    "group": "seo",
+    "primary": "library/aaron-marketing-skills/seo-geo/survey/content-gap-analysis/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "content-translation",
+    "group": "seo",
+    "primary": "library/akii-seo-ai-search-optimizer/skills/content-translation/SKILL.md",
+    "source": "akii-seo-ai-search-optimizer",
+    "complements": []
+  },
+  {
+    "id": "domain-authority-auditor",
+    "group": "seo",
+    "primary": "library/aaron-marketing-skills/seo-geo/evaluate/domain-authority-auditor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "internal-linking",
+    "group": "seo",
+    "primary": "library/akii-seo-ai-search-optimizer/skills/internal-linking/SKILL.md",
+    "source": "akii-seo-ai-search-optimizer",
+    "complements": []
+  },
+  {
+    "id": "keyword-research",
+    "group": "seo",
+    "primary": "library/aaron-marketing-skills/seo-geo/survey/keyword-research/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "offsite-signal-analyzer",
+    "group": "seo",
+    "primary": "library/aaron-marketing-skills/seo-geo/evaluate/offsite-signal-analyzer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "page-play-builder",
+    "group": "seo",
+    "primary": "library/aaron-marketing-skills/seo-geo/implement/page-play-builder/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "performance-monitor",
+    "group": "seo",
+    "primary": "library/aaron-marketing-skills/seo-geo/evaluate/performance-monitor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "rank-tracker",
+    "group": "seo",
+    "primary": "library/aaron-marketing-skills/seo-geo/evaluate/rank-tracker/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "seo",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-agentic",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-agentic/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-audit",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-audit/SKILL.md",
+    "source": "claude-seo",
+    "complements": [
+      "library/marketingskills/skills/seo-audit/SKILL.md",
+      "library/akii-seo-ai-search-optimizer/skills/seo-audit/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-backlinks",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-backlinks/SKILL.md",
+    "source": "claude-seo",
+    "complements": [
+      "library/marketingskills/skills/link-building/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-bing",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-bing/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-cluster",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-cluster/SKILL.md",
+    "source": "claude-seo",
+    "complements": [
+      "library/akii-seo-ai-search-optimizer/skills/keyword-clustering/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-competitor-pages",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-competitor-pages/SKILL.md",
+    "source": "claude-seo",
+    "complements": [
+      "library/aaron-marketing-skills/seo-geo/survey/competitor-analysis/SKILL.md",
+      "library/akii-seo-ai-search-optimizer/skills/competitor-intel/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-content",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-content/SKILL.md",
+    "source": "claude-seo",
+    "complements": [
+      "library/aaron-marketing-skills/seo-geo/tune/content-quality-auditor/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-content-brief",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-content-brief/SKILL.md",
+    "source": "claude-seo",
+    "complements": [
+      "library/akii-seo-ai-search-optimizer/skills/content-brief/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-dataforseo",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-dataforseo/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-drift",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-drift/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-ecommerce",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-ecommerce/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-firecrawl",
+    "group": "seo",
+    "primary": "library/claude-seo/extensions/firecrawl/skills/seo-firecrawl/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-flow",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-flow/SKILL.md",
+    "source": "claude-seo",
+    "complements": [
+      "library/marketingskills/skills/site-architecture/SKILL.md",
+      "library/aaron-marketing-skills/seo-geo/tune/site-structure-optimizer/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-google",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-google/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-hreflang",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-hreflang/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-image-gen",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-image-gen/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-images",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-images/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-local",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-local/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-maps",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-maps/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-matomo",
+    "group": "seo",
+    "primary": "library/claude-seo/extensions/matomo/skills/seo-matomo/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-page",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-page/SKILL.md",
+    "source": "claude-seo",
+    "complements": [
+      "library/aaron-marketing-skills/seo-geo/tune/on-page-seo-checker/SKILL.md",
+      "library/akii-seo-ai-search-optimizer/skills/optimize-page/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-plan",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-plan/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-posthog",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-posthog/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-programmatic",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-programmatic/SKILL.md",
+    "source": "claude-seo",
+    "complements": [
+      "library/marketingskills/skills/programmatic-seo/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-publish",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-publish/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-schema",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-schema/SKILL.md",
+    "source": "claude-seo",
+    "complements": [
+      "library/marketingskills/skills/schema/SKILL.md",
+      "library/aaron-marketing-skills/seo-geo/implement/serp-markup-builder/SKILL.md",
+      "library/akii-seo-ai-search-optimizer/skills/schema-markup/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-shopify",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-shopify/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-sitemap",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-sitemap/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-sxo",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-sxo/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "seo-technical",
+    "group": "seo",
+    "primary": "library/claude-seo/skills/seo-technical/SKILL.md",
+    "source": "claude-seo",
+    "complements": [
+      "library/aaron-marketing-skills/seo-geo/tune/technical-seo-checker/SKILL.md"
+    ]
+  },
+  {
+    "id": "seo-unlighthouse",
+    "group": "seo",
+    "primary": "library/claude-seo/extensions/unlighthouse/skills/seo-unlighthouse/SKILL.md",
+    "source": "claude-seo",
+    "complements": []
+  },
+  {
+    "id": "serp-analysis",
+    "group": "seo",
+    "primary": "library/aaron-marketing-skills/seo-geo/survey/serp-analysis/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "advocacy-program-designer",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/craft/advocacy-program-designer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "channel-portfolio-planner",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/explore/channel-portfolio-planner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "community-marketing",
+    "group": "social",
+    "primary": "library/marketingskills/skills/community-marketing/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "crisis-response-planner",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/host/crisis-response-planner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "dark-social-attributor",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/observe/dark-social-attributor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "engagement-inbox-manager",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/host/engagement-inbox-manager/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "events",
+    "group": "social",
+    "primary": "library/marketingskills/skills/events/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "participation-warmup-planner",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/explore/participation-warmup-planner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "platform-norm-profiler",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/explore/platform-norm-profiler/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "share-of-voice-tracker",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/observe/share-of-voice-tracker/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "short-video-scripter",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/craft/short-video-scripter/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "social",
+    "group": "social",
+    "primary": "library/marketingskills/skills/social/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/social/craft/social-creative-builder/SKILL.md"
+    ]
+  },
+  {
+    "id": "social-calendar-builder",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/craft/social-calendar-builder/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "social-measurement-loop",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/observe/social-measurement-loop/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "social-pulse-monitor",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/observe/social-pulse-monitor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "social-quality-auditor",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/host/social-quality-auditor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "social-selling-planner",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/host/social-selling-planner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "voice-dossier-builder",
+    "group": "social",
+    "primary": "library/aaron-marketing-skills/social/explore/voice-dossier-builder/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "audience-belief-mapper",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/trace/audience-belief-mapper/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "brand-language-codifier",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/architect/brand-language-codifier/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "category-narrative-mapper",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/trace/category-narrative-mapper/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "co-marketing",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/co-marketing/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "competitor-profiling",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/competitor-profiling/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "competitors",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/competitors/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "customer-research",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/customer-research/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "directory-submissions",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/directory-submissions/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "free-tools",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/free-tools/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "lead-magnets",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/lead-magnets/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/email/setup/list-growth-designer/SKILL.md"
+    ]
+  },
+  {
+    "id": "marketing-council",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/marketing-council/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "marketing-ideas",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/marketing-ideas/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "marketing-loops",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/marketing-loops/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "marketing-plan",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/marketing-plan/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "marketing-psychology",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/marketing-psychology/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "message-system-architect",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/architect/message-system-architect/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "narrative-baseline-mapper",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/trace/narrative-baseline-mapper/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "narrative-cascade-planner",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/land/narrative-cascade-planner/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "narrative-drift-monitor",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/evaluate/narrative-drift-monitor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "narrative-enablement-kit",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/land/narrative-enablement-kit/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "narrative-quality-auditor",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/evaluate/narrative-quality-auditor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "narrative-resonance-monitor",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/evaluate/narrative-resonance-monitor/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "offers",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/offers/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "pitch-narrative-builder",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/land/pitch-narrative-builder/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "positioning-truth-tracer",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/trace/positioning-truth-tracer/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "pricing",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/pricing/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/launch/assemble/pricing-packaging-planner/SKILL.md"
+    ]
+  },
+  {
+    "id": "product-marketing",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/product-marketing/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/launch/research/positioning-mapper/SKILL.md",
+      "library/aaron-marketing-skills/narrative/architect/strategic-narrative-designer/SKILL.md"
+    ]
+  },
+  {
+    "id": "proof-point-packager",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/land/proof-point-packager/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  },
+  {
+    "id": "prospecting",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/prospecting/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "referrals",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/referrals/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "reverse-engineer-marketing",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/reverse-engineer-marketing/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "revops",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/revops/SKILL.md",
+    "source": "marketingskills",
+    "complements": []
+  },
+  {
+    "id": "sales-enablement",
+    "group": "strategy",
+    "primary": "library/marketingskills/skills/sales-enablement/SKILL.md",
+    "source": "marketingskills",
+    "complements": [
+      "library/aaron-marketing-skills/launch/assemble/sales-enablement-kit/SKILL.md"
+    ]
+  },
+  {
+    "id": "story-bank-builder",
+    "group": "strategy",
+    "primary": "library/aaron-marketing-skills/narrative/architect/story-bank-builder/SKILL.md",
+    "source": "aaron-marketing-skills",
+    "complements": []
+  }
+]

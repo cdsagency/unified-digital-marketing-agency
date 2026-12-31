@@ -1,0 +1,9 @@
+[
+  {
+    "sha256": "3604eb0db3cfe7b88ef666eb989b58204e95e4ea325e0c7caf1ec67e430572b3",
+    "paths": [
+      "tests/fixtures/invalid/body-frontmatter/expected-error.txt",
+      "tests/fixtures/invalid/unclosed-frontmatter/expected-error.txt"
+    ]
+  }
+]

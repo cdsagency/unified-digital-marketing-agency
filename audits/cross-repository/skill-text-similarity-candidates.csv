@@ -1,0 +1,11 @@
+tfidf_cosine,same_declared_name,repo_a,path_a,name_a,repo_b,path_b,name_b
+0.39395,False,aaron-marketing-skills,seo-geo/tune/site-structure-optimizer/SKILL.md,site-structure-optimizer,marketingskills,skills/site-architecture/SKILL.md,site-architecture
+0.33476,False,claude-seo,skills/seo-geo/SKILL.md,seo-geo,marketingskills,skills/ai-seo/SKILL.md,ai-seo
+0.31058,False,akii-seo-ai-search-optimizer,skills/schema-markup/SKILL.md,schema-markup,marketingskills,skills/schema/SKILL.md,schema
+0.28594,False,claude-seo,skills/seo-geo/SKILL.md,seo-geo,geo-optimizer-skill,plugins/geo-optimizer/skills/geo-optimizer/SKILL.md,geo-optimizer
+0.28594,False,claude-seo,skills/seo-geo/SKILL.md,seo-geo,geo-optimizer-skill,SKILL.md,geo-optimizer
+0.27464,False,claude-seo,skills/seo-schema/SKILL.md,seo-schema,marketingskills,skills/schema/SKILL.md,schema
+0.20946,True,akii-seo-ai-search-optimizer,skills/seo-audit/SKILL.md,seo-audit,marketingskills,skills/seo-audit/SKILL.md,seo-audit
+0.19378,True,claude-seo,skills/seo-audit/SKILL.md,seo-audit,marketingskills,skills/seo-audit/SKILL.md,seo-audit
+0.18971,True,akii-seo-ai-search-optimizer,skills/seo-audit/SKILL.md,seo-audit,claude-seo,skills/seo-audit/SKILL.md,seo-audit
+0.15926,True,akii-seo-ai-search-optimizer,skills/content-strategy/SKILL.md,content-strategy,marketingskills,skills/content-strategy/SKILL.md,content-strategy

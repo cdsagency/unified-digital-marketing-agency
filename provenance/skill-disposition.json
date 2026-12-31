@@ -1,0 +1,2027 @@
+[
+  {
+    "repo": "claude-seo",
+    "path": "extensions/banana/skills/seo-image-gen/SKILL.md",
+    "name": "seo-image-gen",
+    "group": "seo",
+    "canonical": "seo-image-gen",
+    "disposition": "duplicate",
+    "reference": null
+  },
+  {
+    "repo": "claude-seo",
+    "path": "extensions/bing-webmaster/skills/seo-bing/SKILL.md",
+    "name": "seo-bing",
+    "group": "seo",
+    "canonical": "seo-bing",
+    "disposition": "duplicate",
+    "reference": null
+  },
+  {
+    "repo": "claude-seo",
+    "path": "extensions/dataforseo/skills/seo-dataforseo/SKILL.md",
+    "name": "seo-dataforseo",
+    "group": "seo",
+    "canonical": "seo-dataforseo",
+    "disposition": "duplicate",
+    "reference": null
+  },
+  {
+    "repo": "claude-seo",
+    "path": "extensions/firecrawl/skills/seo-firecrawl/SKILL.md",
+    "name": "seo-firecrawl",
+    "group": "seo",
+    "canonical": "seo-firecrawl",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/extensions/firecrawl/skills/seo-firecrawl/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "extensions/matomo/skills/seo-matomo/SKILL.md",
+    "name": "seo-matomo",
+    "group": "seo",
+    "canonical": "seo-matomo",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/extensions/matomo/skills/seo-matomo/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "extensions/posthog/skills/seo-posthog/SKILL.md",
+    "name": "seo-posthog",
+    "group": "seo",
+    "canonical": "seo-posthog",
+    "disposition": "duplicate",
+    "reference": null
+  },
+  {
+    "repo": "claude-seo",
+    "path": "extensions/shopify/skills/seo-shopify/SKILL.md",
+    "name": "seo-shopify",
+    "group": "seo",
+    "canonical": "seo-shopify",
+    "disposition": "duplicate",
+    "reference": null
+  },
+  {
+    "repo": "claude-seo",
+    "path": "extensions/unlighthouse/skills/seo-unlighthouse/SKILL.md",
+    "name": "seo-unlighthouse",
+    "group": "seo",
+    "canonical": "seo-unlighthouse",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/extensions/unlighthouse/skills/seo-unlighthouse/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-agentic/SKILL.md",
+    "name": "seo-agentic",
+    "group": "seo",
+    "canonical": "seo-agentic",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-agentic/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-audit/SKILL.md",
+    "name": "seo-audit",
+    "group": "seo",
+    "canonical": "seo-audit",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-audit/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-backlinks/SKILL.md",
+    "name": "seo-backlinks",
+    "group": "seo",
+    "canonical": "seo-backlinks",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-backlinks/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-bing/SKILL.md",
+    "name": "seo-bing",
+    "group": "seo",
+    "canonical": "seo-bing",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-bing/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-cluster/SKILL.md",
+    "name": "seo-cluster",
+    "group": "seo",
+    "canonical": "seo-cluster",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-cluster/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-competitor-pages/SKILL.md",
+    "name": "seo-competitor-pages",
+    "group": "seo",
+    "canonical": "seo-competitor-pages",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-competitor-pages/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-content-brief/SKILL.md",
+    "name": "seo-content-brief",
+    "group": "seo",
+    "canonical": "seo-content-brief",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-content-brief/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-content/SKILL.md",
+    "name": "seo-content",
+    "group": "seo",
+    "canonical": "seo-content",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-content/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-dataforseo/SKILL.md",
+    "name": "seo-dataforseo",
+    "group": "seo",
+    "canonical": "seo-dataforseo",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-dataforseo/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-drift/SKILL.md",
+    "name": "seo-drift",
+    "group": "seo",
+    "canonical": "seo-drift",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-drift/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-ecommerce/SKILL.md",
+    "name": "seo-ecommerce",
+    "group": "seo",
+    "canonical": "seo-ecommerce",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-ecommerce/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-flow/SKILL.md",
+    "name": "seo-flow",
+    "group": "seo",
+    "canonical": "seo-flow",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-flow/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-geo/SKILL.md",
+    "name": "seo-geo",
+    "group": "geo",
+    "canonical": "seo-geo",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-geo/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-google/SKILL.md",
+    "name": "seo-google",
+    "group": "seo",
+    "canonical": "seo-google",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-google/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-hreflang/SKILL.md",
+    "name": "seo-hreflang",
+    "group": "seo",
+    "canonical": "seo-hreflang",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-hreflang/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-image-gen/SKILL.md",
+    "name": "seo-image-gen",
+    "group": "seo",
+    "canonical": "seo-image-gen",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-image-gen/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-images/SKILL.md",
+    "name": "seo-images",
+    "group": "seo",
+    "canonical": "seo-images",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-images/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-local/SKILL.md",
+    "name": "seo-local",
+    "group": "seo",
+    "canonical": "seo-local",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-local/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-maps/SKILL.md",
+    "name": "seo-maps",
+    "group": "seo",
+    "canonical": "seo-maps",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-maps/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-page/SKILL.md",
+    "name": "seo-page",
+    "group": "seo",
+    "canonical": "seo-page",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-page/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-plan/SKILL.md",
+    "name": "seo-plan",
+    "group": "seo",
+    "canonical": "seo-plan",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-plan/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-posthog/SKILL.md",
+    "name": "seo-posthog",
+    "group": "seo",
+    "canonical": "seo-posthog",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-posthog/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-programmatic/SKILL.md",
+    "name": "seo-programmatic",
+    "group": "seo",
+    "canonical": "seo-programmatic",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-programmatic/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-publish/SKILL.md",
+    "name": "seo-publish",
+    "group": "seo",
+    "canonical": "seo-publish",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-publish/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-schema/SKILL.md",
+    "name": "seo-schema",
+    "group": "seo",
+    "canonical": "seo-schema",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-schema/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-shopify/SKILL.md",
+    "name": "seo-shopify",
+    "group": "seo",
+    "canonical": "seo-shopify",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-shopify/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-sitemap/SKILL.md",
+    "name": "seo-sitemap",
+    "group": "seo",
+    "canonical": "seo-sitemap",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-sitemap/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-sxo/SKILL.md",
+    "name": "seo-sxo",
+    "group": "seo",
+    "canonical": "seo-sxo",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-sxo/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo-technical/SKILL.md",
+    "name": "seo-technical",
+    "group": "seo",
+    "canonical": "seo-technical",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo-technical/SKILL.md"
+  },
+  {
+    "repo": "claude-seo",
+    "path": "skills/seo/SKILL.md",
+    "name": "seo",
+    "group": "seo",
+    "canonical": "seo",
+    "disposition": "canonical",
+    "reference": "library/claude-seo/skills/seo/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/ab-testing/SKILL.md",
+    "name": "ab-testing",
+    "group": "conversion",
+    "canonical": "ab-testing",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/ab-testing/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/ad-creative/SKILL.md",
+    "name": "ad-creative",
+    "group": "paid",
+    "canonical": "ad-creative",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/ad-creative/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/ads/SKILL.md",
+    "name": "ads",
+    "group": "paid",
+    "canonical": "ads",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/ads/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/ai-seo/SKILL.md",
+    "name": "ai-seo",
+    "group": "geo",
+    "canonical": "geo-optimizer",
+    "disposition": "complement",
+    "reference": "library/marketingskills/skills/ai-seo/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/analytics/SKILL.md",
+    "name": "analytics",
+    "group": "paid",
+    "canonical": "analytics",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/analytics/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/aso/SKILL.md",
+    "name": "aso",
+    "group": "seo",
+    "canonical": "aso",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/aso/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/attribution/SKILL.md",
+    "name": "attribution",
+    "group": "paid",
+    "canonical": "attribution",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/attribution/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/churn-prevention/SKILL.md",
+    "name": "churn-prevention",
+    "group": "conversion",
+    "canonical": "churn-prevention",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/churn-prevention/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/co-marketing/SKILL.md",
+    "name": "co-marketing",
+    "group": "strategy",
+    "canonical": "co-marketing",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/co-marketing/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/cold-email/SKILL.md",
+    "name": "cold-email",
+    "group": "email",
+    "canonical": "cold-email",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/cold-email/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/community-marketing/SKILL.md",
+    "name": "community-marketing",
+    "group": "social",
+    "canonical": "community-marketing",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/community-marketing/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/competitor-profiling/SKILL.md",
+    "name": "competitor-profiling",
+    "group": "strategy",
+    "canonical": "competitor-profiling",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/competitor-profiling/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/competitors/SKILL.md",
+    "name": "competitors",
+    "group": "strategy",
+    "canonical": "competitors",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/competitors/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/content-strategy/SKILL.md",
+    "name": "content-strategy",
+    "group": "content",
+    "canonical": "content-strategy",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/content-strategy/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/conversion-tracking/SKILL.md",
+    "name": "conversion-tracking",
+    "group": "paid",
+    "canonical": "conversion-tracking",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/conversion-tracking/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/copy-editing/SKILL.md",
+    "name": "copy-editing",
+    "group": "content",
+    "canonical": "copy-editing",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/copy-editing/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/copywriting/SKILL.md",
+    "name": "copywriting",
+    "group": "content",
+    "canonical": "copywriting",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/copywriting/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/cro/SKILL.md",
+    "name": "cro",
+    "group": "conversion",
+    "canonical": "cro",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/cro/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/customer-research/SKILL.md",
+    "name": "customer-research",
+    "group": "strategy",
+    "canonical": "customer-research",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/customer-research/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/directory-submissions/SKILL.md",
+    "name": "directory-submissions",
+    "group": "strategy",
+    "canonical": "directory-submissions",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/directory-submissions/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/emails/SKILL.md",
+    "name": "emails",
+    "group": "email",
+    "canonical": "emails",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/emails/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/events/SKILL.md",
+    "name": "events",
+    "group": "social",
+    "canonical": "events",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/events/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/free-tools/SKILL.md",
+    "name": "free-tools",
+    "group": "strategy",
+    "canonical": "free-tools",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/free-tools/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/image/SKILL.md",
+    "name": "image",
+    "group": "content",
+    "canonical": "image",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/image/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/influencer-marketing/SKILL.md",
+    "name": "influencer-marketing",
+    "group": "influencer",
+    "canonical": "influencer-marketing",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/influencer-marketing/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/launch/SKILL.md",
+    "name": "launch",
+    "group": "launch",
+    "canonical": "launch",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/launch/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/lead-magnets/SKILL.md",
+    "name": "lead-magnets",
+    "group": "strategy",
+    "canonical": "lead-magnets",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/lead-magnets/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/link-building/SKILL.md",
+    "name": "link-building",
+    "group": "seo",
+    "canonical": "seo-backlinks",
+    "disposition": "complement",
+    "reference": "library/marketingskills/skills/link-building/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/marketing-council/SKILL.md",
+    "name": "marketing-council",
+    "group": "strategy",
+    "canonical": "marketing-council",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/marketing-council/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/marketing-ideas/SKILL.md",
+    "name": "marketing-ideas",
+    "group": "strategy",
+    "canonical": "marketing-ideas",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/marketing-ideas/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/marketing-loops/SKILL.md",
+    "name": "marketing-loops",
+    "group": "strategy",
+    "canonical": "marketing-loops",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/marketing-loops/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/marketing-plan/SKILL.md",
+    "name": "marketing-plan",
+    "group": "strategy",
+    "canonical": "marketing-plan",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/marketing-plan/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/marketing-psychology/SKILL.md",
+    "name": "marketing-psychology",
+    "group": "strategy",
+    "canonical": "marketing-psychology",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/marketing-psychology/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/offers/SKILL.md",
+    "name": "offers",
+    "group": "strategy",
+    "canonical": "offers",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/offers/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/onboarding/SKILL.md",
+    "name": "onboarding",
+    "group": "conversion",
+    "canonical": "onboarding",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/onboarding/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/paywalls/SKILL.md",
+    "name": "paywalls",
+    "group": "conversion",
+    "canonical": "paywalls",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/paywalls/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/popups/SKILL.md",
+    "name": "popups",
+    "group": "conversion",
+    "canonical": "popups",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/popups/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/pricing/SKILL.md",
+    "name": "pricing",
+    "group": "strategy",
+    "canonical": "pricing",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/pricing/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/product-marketing/SKILL.md",
+    "name": "product-marketing",
+    "group": "strategy",
+    "canonical": "product-marketing",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/product-marketing/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/programmatic-seo/SKILL.md",
+    "name": "programmatic-seo",
+    "group": "seo",
+    "canonical": "seo-programmatic",
+    "disposition": "complement",
+    "reference": "library/marketingskills/skills/programmatic-seo/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/prospecting/SKILL.md",
+    "name": "prospecting",
+    "group": "strategy",
+    "canonical": "prospecting",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/prospecting/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/public-relations/SKILL.md",
+    "name": "public-relations",
+    "group": "influencer",
+    "canonical": "public-relations",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/public-relations/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/referrals/SKILL.md",
+    "name": "referrals",
+    "group": "strategy",
+    "canonical": "referrals",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/referrals/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/reverse-engineer-marketing/SKILL.md",
+    "name": "reverse-engineer-marketing",
+    "group": "strategy",
+    "canonical": "reverse-engineer-marketing",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/reverse-engineer-marketing/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/revops/SKILL.md",
+    "name": "revops",
+    "group": "strategy",
+    "canonical": "revops",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/revops/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/sales-enablement/SKILL.md",
+    "name": "sales-enablement",
+    "group": "strategy",
+    "canonical": "sales-enablement",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/sales-enablement/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/schema/SKILL.md",
+    "name": "schema",
+    "group": "seo",
+    "canonical": "seo-schema",
+    "disposition": "complement",
+    "reference": "library/marketingskills/skills/schema/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/seo-audit/SKILL.md",
+    "name": "seo-audit",
+    "group": "seo",
+    "canonical": "seo-audit",
+    "disposition": "complement",
+    "reference": "library/marketingskills/skills/seo-audit/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/signup/SKILL.md",
+    "name": "signup",
+    "group": "conversion",
+    "canonical": "signup",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/signup/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/site-architecture/SKILL.md",
+    "name": "site-architecture",
+    "group": "seo",
+    "canonical": "seo-flow",
+    "disposition": "complement",
+    "reference": "library/marketingskills/skills/site-architecture/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/sms/SKILL.md",
+    "name": "sms",
+    "group": "email",
+    "canonical": "sms",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/sms/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/social/SKILL.md",
+    "name": "social",
+    "group": "social",
+    "canonical": "social",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/social/SKILL.md"
+  },
+  {
+    "repo": "marketingskills",
+    "path": "skills/video/SKILL.md",
+    "name": "video",
+    "group": "content",
+    "canonical": "video",
+    "disposition": "canonical",
+    "reference": "library/marketingskills/skills/video/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/activate/ad-account-auditor/SKILL.md",
+    "name": "ad-account-auditor",
+    "group": "paid",
+    "canonical": "ad-account-auditor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/ad/activate/ad-account-auditor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/activate/conversion-signal-qa/SKILL.md",
+    "name": "conversion-signal-qa",
+    "group": "paid",
+    "canonical": "conversion-tracking",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/ad/activate/conversion-signal-qa/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/activate/conversion-value-mapper/SKILL.md",
+    "name": "conversion-value-mapper",
+    "group": "paid",
+    "canonical": "conversion-value-mapper",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/ad/activate/conversion-value-mapper/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/activate/placement-exclusion-manager/SKILL.md",
+    "name": "placement-exclusion-manager",
+    "group": "paid",
+    "canonical": "placement-exclusion-manager",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/ad/activate/placement-exclusion-manager/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/orchestrate/ad-creative-builder/SKILL.md",
+    "name": "ad-creative-builder",
+    "group": "paid",
+    "canonical": "ad-creative",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/ad/orchestrate/ad-creative-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/orchestrate/ad-test-designer/SKILL.md",
+    "name": "ad-test-designer",
+    "group": "paid",
+    "canonical": "ab-testing",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/ad/orchestrate/ad-test-designer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/orchestrate/bid-strategy-planner/SKILL.md",
+    "name": "bid-strategy-planner",
+    "group": "paid",
+    "canonical": "bid-strategy-planner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/ad/orchestrate/bid-strategy-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/orchestrate/landing-experience-checker/SKILL.md",
+    "name": "landing-experience-checker",
+    "group": "paid",
+    "canonical": "cro",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/ad/orchestrate/landing-experience-checker/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/research/audience-segment-builder/SKILL.md",
+    "name": "audience-segment-builder",
+    "group": "paid",
+    "canonical": "audience-segment-builder",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/ad/research/audience-segment-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/research/campaign-architect/SKILL.md",
+    "name": "campaign-architect",
+    "group": "paid",
+    "canonical": "campaign-architect",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/ad/research/campaign-architect/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/research/product-feed-optimizer/SKILL.md",
+    "name": "product-feed-optimizer",
+    "group": "paid",
+    "canonical": "product-feed-optimizer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/ad/research/product-feed-optimizer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/research/search-term-miner/SKILL.md",
+    "name": "search-term-miner",
+    "group": "paid",
+    "canonical": "search-term-miner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/ad/research/search-term-miner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/scale/attribution-reconciler/SKILL.md",
+    "name": "attribution-reconciler",
+    "group": "paid",
+    "canonical": "attribution",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/ad/scale/attribution-reconciler/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/scale/budget-pacing-monitor/SKILL.md",
+    "name": "budget-pacing-monitor",
+    "group": "paid",
+    "canonical": "budget-pacing-monitor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/ad/scale/budget-pacing-monitor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/scale/fatigue-frequency-manager/SKILL.md",
+    "name": "fatigue-frequency-manager",
+    "group": "paid",
+    "canonical": "fatigue-frequency-manager",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/ad/scale/fatigue-frequency-manager/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "ad/scale/paid-measurement-loop/SKILL.md",
+    "name": "paid-measurement-loop",
+    "group": "paid",
+    "canonical": "paid-measurement-loop",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/ad/scale/paid-measurement-loop/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/deliver/cold-outbound-sequencer/SKILL.md",
+    "name": "cold-outbound-sequencer",
+    "group": "email",
+    "canonical": "cold-email",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/email/deliver/cold-outbound-sequencer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/deliver/email-quality-auditor/SKILL.md",
+    "name": "email-quality-auditor",
+    "group": "email",
+    "canonical": "email-quality-auditor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/deliver/email-quality-auditor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/deliver/inbox-placement-monitor/SKILL.md",
+    "name": "inbox-placement-monitor",
+    "group": "email",
+    "canonical": "inbox-placement-monitor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/deliver/inbox-placement-monitor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/deliver/send-experiment-designer/SKILL.md",
+    "name": "send-experiment-designer",
+    "group": "email",
+    "canonical": "send-experiment-designer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/deliver/send-experiment-designer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/engage/dynamic-content-personalizer/SKILL.md",
+    "name": "dynamic-content-personalizer",
+    "group": "email",
+    "canonical": "dynamic-content-personalizer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/engage/dynamic-content-personalizer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/engage/email-creative-builder/SKILL.md",
+    "name": "email-creative-builder",
+    "group": "email",
+    "canonical": "emails",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/email/engage/email-creative-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/engage/email-render-builder/SKILL.md",
+    "name": "email-render-builder",
+    "group": "email",
+    "canonical": "email-render-builder",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/engage/email-render-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/engage/subject-line-lab/SKILL.md",
+    "name": "subject-line-lab",
+    "group": "email",
+    "canonical": "subject-line-lab",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/engage/subject-line-lab/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/nurture/email-sequence-designer/SKILL.md",
+    "name": "email-sequence-designer",
+    "group": "email",
+    "canonical": "emails",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/email/nurture/email-sequence-designer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/nurture/newsletter-monetization-planner/SKILL.md",
+    "name": "newsletter-monetization-planner",
+    "group": "email",
+    "canonical": "newsletter-monetization-planner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/nurture/newsletter-monetization-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/nurture/preference-frequency-manager/SKILL.md",
+    "name": "preference-frequency-manager",
+    "group": "email",
+    "canonical": "preference-frequency-manager",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/nurture/preference-frequency-manager/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/nurture/reactivation-specialist/SKILL.md",
+    "name": "reactivation-specialist",
+    "group": "email",
+    "canonical": "reactivation-specialist",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/nurture/reactivation-specialist/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/setup/deliverability-qa/SKILL.md",
+    "name": "deliverability-qa",
+    "group": "email",
+    "canonical": "deliverability-qa",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/setup/deliverability-qa/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/setup/list-growth-designer/SKILL.md",
+    "name": "list-growth-designer",
+    "group": "email",
+    "canonical": "lead-magnets",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/email/setup/list-growth-designer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/setup/list-hygiene-monitor/SKILL.md",
+    "name": "list-hygiene-monitor",
+    "group": "email",
+    "canonical": "list-hygiene-monitor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/setup/list-hygiene-monitor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "email/setup/list-segment-builder/SKILL.md",
+    "name": "list-segment-builder",
+    "group": "email",
+    "canonical": "list-segment-builder",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/email/setup/list-segment-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/activate/content-amplifier/SKILL.md",
+    "name": "content-amplifier",
+    "group": "influencer",
+    "canonical": "content-amplifier",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/activate/content-amplifier/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/activate/contract-helper/SKILL.md",
+    "name": "contract-helper",
+    "group": "influencer",
+    "canonical": "contract-helper",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/activate/contract-helper/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/activate/creator-content-auditor/SKILL.md",
+    "name": "creator-content-auditor",
+    "group": "influencer",
+    "canonical": "influencer-marketing",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/influencer/activate/creator-content-auditor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/activate/outreach-manager/SKILL.md",
+    "name": "outreach-manager",
+    "group": "influencer",
+    "canonical": "outreach-manager",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/activate/outreach-manager/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/report/landing-optimizer/SKILL.md",
+    "name": "landing-optimizer",
+    "group": "influencer",
+    "canonical": "cro",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/influencer/report/landing-optimizer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/report/performance-analyzer/SKILL.md",
+    "name": "performance-analyzer",
+    "group": "influencer",
+    "canonical": "performance-analyzer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/report/performance-analyzer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/report/report-generator/SKILL.md",
+    "name": "report-generator",
+    "group": "influencer",
+    "canonical": "report-generator",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/report/report-generator/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/report/roi-calculator/SKILL.md",
+    "name": "roi-calculator",
+    "group": "influencer",
+    "canonical": "roi-calculator",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/report/roi-calculator/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/scout/audience-mapper/SKILL.md",
+    "name": "audience-mapper",
+    "group": "influencer",
+    "canonical": "audience-mapper",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/scout/audience-mapper/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/scout/fit-scorer/SKILL.md",
+    "name": "fit-scorer",
+    "group": "influencer",
+    "canonical": "fit-scorer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/scout/fit-scorer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/scout/influencer-discovery/SKILL.md",
+    "name": "influencer-discovery",
+    "group": "influencer",
+    "canonical": "influencer-discovery",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/scout/influencer-discovery/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/scout/trend-spotter/SKILL.md",
+    "name": "trend-spotter",
+    "group": "influencer",
+    "canonical": "trend-spotter",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/scout/trend-spotter/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/target/brief-generator/SKILL.md",
+    "name": "brief-generator",
+    "group": "influencer",
+    "canonical": "brief-generator",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/target/brief-generator/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/target/budget-optimizer/SKILL.md",
+    "name": "budget-optimizer",
+    "group": "influencer",
+    "canonical": "budget-optimizer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/target/budget-optimizer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/target/campaign-planner/SKILL.md",
+    "name": "campaign-planner",
+    "group": "influencer",
+    "canonical": "campaign-planner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/target/campaign-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "influencer/target/competitor-tracker/SKILL.md",
+    "name": "competitor-tracker",
+    "group": "influencer",
+    "canonical": "competitor-tracker",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/influencer/target/competitor-tracker/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/assemble/launch-asset-packager/SKILL.md",
+    "name": "launch-asset-packager",
+    "group": "launch",
+    "canonical": "launch-asset-packager",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/launch/assemble/launch-asset-packager/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/assemble/message-house-builder/SKILL.md",
+    "name": "message-house-builder",
+    "group": "launch",
+    "canonical": "message-house-builder",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/launch/assemble/message-house-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/assemble/pricing-packaging-planner/SKILL.md",
+    "name": "pricing-packaging-planner",
+    "group": "launch",
+    "canonical": "pricing",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/launch/assemble/pricing-packaging-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/assemble/sales-enablement-kit/SKILL.md",
+    "name": "sales-enablement-kit",
+    "group": "launch",
+    "canonical": "sales-enablement",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/launch/assemble/sales-enablement-kit/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/mobilize/community-launch-runner/SKILL.md",
+    "name": "community-launch-runner",
+    "group": "launch",
+    "canonical": "community-launch-runner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/launch/mobilize/community-launch-runner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/mobilize/launch-day-conductor/SKILL.md",
+    "name": "launch-day-conductor",
+    "group": "launch",
+    "canonical": "launch",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/launch/mobilize/launch-day-conductor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/mobilize/launch-readiness-auditor/SKILL.md",
+    "name": "launch-readiness-auditor",
+    "group": "launch",
+    "canonical": "launch-readiness-auditor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/launch/mobilize/launch-readiness-auditor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/mobilize/press-media-relations/SKILL.md",
+    "name": "press-media-relations",
+    "group": "launch",
+    "canonical": "public-relations",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/launch/mobilize/press-media-relations/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/prove/launch-feedback-synthesizer/SKILL.md",
+    "name": "launch-feedback-synthesizer",
+    "group": "launch",
+    "canonical": "launch-feedback-synthesizer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/launch/prove/launch-feedback-synthesizer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/prove/launch-monitor/SKILL.md",
+    "name": "launch-monitor",
+    "group": "launch",
+    "canonical": "launch-monitor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/launch/prove/launch-monitor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/prove/launch-retro-analyzer/SKILL.md",
+    "name": "launch-retro-analyzer",
+    "group": "launch",
+    "canonical": "launch-retro-analyzer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/launch/prove/launch-retro-analyzer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/prove/momentum-planner/SKILL.md",
+    "name": "momentum-planner",
+    "group": "launch",
+    "canonical": "momentum-planner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/launch/prove/momentum-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/research/early-access-designer/SKILL.md",
+    "name": "early-access-designer",
+    "group": "launch",
+    "canonical": "early-access-designer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/launch/research/early-access-designer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/research/launch-tier-planner/SKILL.md",
+    "name": "launch-tier-planner",
+    "group": "launch",
+    "canonical": "launch-tier-planner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/launch/research/launch-tier-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/research/launch-window-planner/SKILL.md",
+    "name": "launch-window-planner",
+    "group": "launch",
+    "canonical": "launch-window-planner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/launch/research/launch-window-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "launch/research/positioning-mapper/SKILL.md",
+    "name": "positioning-mapper",
+    "group": "launch",
+    "canonical": "product-marketing",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/launch/research/positioning-mapper/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/architect/brand-language-codifier/SKILL.md",
+    "name": "brand-language-codifier",
+    "group": "strategy",
+    "canonical": "brand-language-codifier",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/architect/brand-language-codifier/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/architect/message-system-architect/SKILL.md",
+    "name": "message-system-architect",
+    "group": "strategy",
+    "canonical": "message-system-architect",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/architect/message-system-architect/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/architect/story-bank-builder/SKILL.md",
+    "name": "story-bank-builder",
+    "group": "strategy",
+    "canonical": "story-bank-builder",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/architect/story-bank-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/architect/strategic-narrative-designer/SKILL.md",
+    "name": "strategic-narrative-designer",
+    "group": "strategy",
+    "canonical": "product-marketing",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/narrative/architect/strategic-narrative-designer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/evaluate/message-test-designer/SKILL.md",
+    "name": "message-test-designer",
+    "group": "strategy",
+    "canonical": "ab-testing",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/narrative/evaluate/message-test-designer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/evaluate/narrative-drift-monitor/SKILL.md",
+    "name": "narrative-drift-monitor",
+    "group": "strategy",
+    "canonical": "narrative-drift-monitor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/evaluate/narrative-drift-monitor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/evaluate/narrative-quality-auditor/SKILL.md",
+    "name": "narrative-quality-auditor",
+    "group": "strategy",
+    "canonical": "narrative-quality-auditor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/evaluate/narrative-quality-auditor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/evaluate/narrative-resonance-monitor/SKILL.md",
+    "name": "narrative-resonance-monitor",
+    "group": "strategy",
+    "canonical": "narrative-resonance-monitor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/evaluate/narrative-resonance-monitor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/land/narrative-cascade-planner/SKILL.md",
+    "name": "narrative-cascade-planner",
+    "group": "strategy",
+    "canonical": "narrative-cascade-planner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/land/narrative-cascade-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/land/narrative-enablement-kit/SKILL.md",
+    "name": "narrative-enablement-kit",
+    "group": "strategy",
+    "canonical": "narrative-enablement-kit",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/land/narrative-enablement-kit/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/land/pitch-narrative-builder/SKILL.md",
+    "name": "pitch-narrative-builder",
+    "group": "strategy",
+    "canonical": "pitch-narrative-builder",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/land/pitch-narrative-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/land/proof-point-packager/SKILL.md",
+    "name": "proof-point-packager",
+    "group": "strategy",
+    "canonical": "proof-point-packager",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/land/proof-point-packager/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/trace/audience-belief-mapper/SKILL.md",
+    "name": "audience-belief-mapper",
+    "group": "strategy",
+    "canonical": "audience-belief-mapper",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/trace/audience-belief-mapper/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/trace/category-narrative-mapper/SKILL.md",
+    "name": "category-narrative-mapper",
+    "group": "strategy",
+    "canonical": "category-narrative-mapper",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/trace/category-narrative-mapper/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/trace/narrative-baseline-mapper/SKILL.md",
+    "name": "narrative-baseline-mapper",
+    "group": "strategy",
+    "canonical": "narrative-baseline-mapper",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/trace/narrative-baseline-mapper/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "narrative/trace/positioning-truth-tracer/SKILL.md",
+    "name": "positioning-truth-tracer",
+    "group": "strategy",
+    "canonical": "positioning-truth-tracer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/narrative/trace/positioning-truth-tracer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "protocol/channel-registry/SKILL.md",
+    "name": "channel-registry",
+    "group": "governance",
+    "canonical": "channel-registry",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/protocol/channel-registry/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "protocol/consent-registry/SKILL.md",
+    "name": "consent-registry",
+    "group": "governance",
+    "canonical": "consent-registry",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/protocol/consent-registry/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "protocol/creator-registry/SKILL.md",
+    "name": "creator-registry",
+    "group": "governance",
+    "canonical": "creator-registry",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/protocol/creator-registry/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "protocol/entity-registry/SKILL.md",
+    "name": "entity-registry",
+    "group": "governance",
+    "canonical": "entity-registry",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/protocol/entity-registry/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "protocol/launch-registry/SKILL.md",
+    "name": "launch-registry",
+    "group": "governance",
+    "canonical": "launch-registry",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/protocol/launch-registry/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "protocol/memory-management/SKILL.md",
+    "name": "memory-management",
+    "group": "governance",
+    "canonical": "memory-management",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/protocol/memory-management/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "protocol/narrative-registry/SKILL.md",
+    "name": "narrative-registry",
+    "group": "governance",
+    "canonical": "narrative-registry",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/protocol/narrative-registry/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "protocol/offer-claims-registry/SKILL.md",
+    "name": "offer-claims-registry",
+    "group": "governance",
+    "canonical": "offer-claims-registry",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/protocol/offer-claims-registry/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/evaluate/domain-authority-auditor/SKILL.md",
+    "name": "domain-authority-auditor",
+    "group": "seo",
+    "canonical": "domain-authority-auditor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/seo-geo/evaluate/domain-authority-auditor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/evaluate/offsite-signal-analyzer/SKILL.md",
+    "name": "offsite-signal-analyzer",
+    "group": "seo",
+    "canonical": "offsite-signal-analyzer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/seo-geo/evaluate/offsite-signal-analyzer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/evaluate/performance-monitor/SKILL.md",
+    "name": "performance-monitor",
+    "group": "seo",
+    "canonical": "performance-monitor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/seo-geo/evaluate/performance-monitor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/evaluate/rank-tracker/SKILL.md",
+    "name": "rank-tracker",
+    "group": "seo",
+    "canonical": "rank-tracker",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/seo-geo/evaluate/rank-tracker/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/implement/content-writer/SKILL.md",
+    "name": "content-writer",
+    "group": "seo",
+    "canonical": "copywriting",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/seo-geo/implement/content-writer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/implement/geo-content-optimizer/SKILL.md",
+    "name": "geo-content-optimizer",
+    "group": "seo",
+    "canonical": "geo-optimizer",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/seo-geo/implement/geo-content-optimizer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/implement/page-play-builder/SKILL.md",
+    "name": "page-play-builder",
+    "group": "seo",
+    "canonical": "page-play-builder",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/seo-geo/implement/page-play-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/implement/serp-markup-builder/SKILL.md",
+    "name": "serp-markup-builder",
+    "group": "seo",
+    "canonical": "seo-schema",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/seo-geo/implement/serp-markup-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/survey/competitor-analysis/SKILL.md",
+    "name": "competitor-analysis",
+    "group": "seo",
+    "canonical": "seo-competitor-pages",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/seo-geo/survey/competitor-analysis/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/survey/content-gap-analysis/SKILL.md",
+    "name": "content-gap-analysis",
+    "group": "seo",
+    "canonical": "content-gap-analysis",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/seo-geo/survey/content-gap-analysis/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/survey/keyword-research/SKILL.md",
+    "name": "keyword-research",
+    "group": "seo",
+    "canonical": "keyword-research",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/seo-geo/survey/keyword-research/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/survey/serp-analysis/SKILL.md",
+    "name": "serp-analysis",
+    "group": "seo",
+    "canonical": "serp-analysis",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/seo-geo/survey/serp-analysis/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/tune/content-quality-auditor/SKILL.md",
+    "name": "content-quality-auditor",
+    "group": "seo",
+    "canonical": "seo-content",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/seo-geo/tune/content-quality-auditor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/tune/on-page-seo-checker/SKILL.md",
+    "name": "on-page-seo-checker",
+    "group": "seo",
+    "canonical": "seo-page",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/seo-geo/tune/on-page-seo-checker/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/tune/site-structure-optimizer/SKILL.md",
+    "name": "site-structure-optimizer",
+    "group": "seo",
+    "canonical": "seo-flow",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/seo-geo/tune/site-structure-optimizer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "seo-geo/tune/technical-seo-checker/SKILL.md",
+    "name": "technical-seo-checker",
+    "group": "seo",
+    "canonical": "seo-technical",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/seo-geo/tune/technical-seo-checker/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/craft/advocacy-program-designer/SKILL.md",
+    "name": "advocacy-program-designer",
+    "group": "social",
+    "canonical": "advocacy-program-designer",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/craft/advocacy-program-designer/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/craft/short-video-scripter/SKILL.md",
+    "name": "short-video-scripter",
+    "group": "social",
+    "canonical": "short-video-scripter",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/craft/short-video-scripter/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/craft/social-calendar-builder/SKILL.md",
+    "name": "social-calendar-builder",
+    "group": "social",
+    "canonical": "social-calendar-builder",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/craft/social-calendar-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/craft/social-creative-builder/SKILL.md",
+    "name": "social-creative-builder",
+    "group": "social",
+    "canonical": "social",
+    "disposition": "complement",
+    "reference": "library/aaron-marketing-skills/social/craft/social-creative-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/explore/channel-portfolio-planner/SKILL.md",
+    "name": "channel-portfolio-planner",
+    "group": "social",
+    "canonical": "channel-portfolio-planner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/explore/channel-portfolio-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/explore/participation-warmup-planner/SKILL.md",
+    "name": "participation-warmup-planner",
+    "group": "social",
+    "canonical": "participation-warmup-planner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/explore/participation-warmup-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/explore/platform-norm-profiler/SKILL.md",
+    "name": "platform-norm-profiler",
+    "group": "social",
+    "canonical": "platform-norm-profiler",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/explore/platform-norm-profiler/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/explore/voice-dossier-builder/SKILL.md",
+    "name": "voice-dossier-builder",
+    "group": "social",
+    "canonical": "voice-dossier-builder",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/explore/voice-dossier-builder/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/host/crisis-response-planner/SKILL.md",
+    "name": "crisis-response-planner",
+    "group": "social",
+    "canonical": "crisis-response-planner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/host/crisis-response-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/host/engagement-inbox-manager/SKILL.md",
+    "name": "engagement-inbox-manager",
+    "group": "social",
+    "canonical": "engagement-inbox-manager",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/host/engagement-inbox-manager/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/host/social-quality-auditor/SKILL.md",
+    "name": "social-quality-auditor",
+    "group": "social",
+    "canonical": "social-quality-auditor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/host/social-quality-auditor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/host/social-selling-planner/SKILL.md",
+    "name": "social-selling-planner",
+    "group": "social",
+    "canonical": "social-selling-planner",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/host/social-selling-planner/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/observe/dark-social-attributor/SKILL.md",
+    "name": "dark-social-attributor",
+    "group": "social",
+    "canonical": "dark-social-attributor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/observe/dark-social-attributor/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/observe/share-of-voice-tracker/SKILL.md",
+    "name": "share-of-voice-tracker",
+    "group": "social",
+    "canonical": "share-of-voice-tracker",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/observe/share-of-voice-tracker/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/observe/social-measurement-loop/SKILL.md",
+    "name": "social-measurement-loop",
+    "group": "social",
+    "canonical": "social-measurement-loop",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/observe/social-measurement-loop/SKILL.md"
+  },
+  {
+    "repo": "aaron-marketing-skills",
+    "path": "social/observe/social-pulse-monitor/SKILL.md",
+    "name": "social-pulse-monitor",
+    "group": "social",
+    "canonical": "social-pulse-monitor",
+    "disposition": "canonical",
+    "reference": "library/aaron-marketing-skills/social/observe/social-pulse-monitor/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/ai-visibility/SKILL.md",
+    "name": "ai-visibility",
+    "group": "geo",
+    "canonical": "geo-optimizer",
+    "disposition": "complement",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/ai-visibility/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/broken-links/SKILL.md",
+    "name": "broken-links",
+    "group": "seo",
+    "canonical": "broken-links",
+    "disposition": "canonical",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/broken-links/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/competitor-intel/SKILL.md",
+    "name": "competitor-intel",
+    "group": "seo",
+    "canonical": "seo-competitor-pages",
+    "disposition": "complement",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/competitor-intel/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/content-brief/SKILL.md",
+    "name": "content-brief",
+    "group": "seo",
+    "canonical": "seo-content-brief",
+    "disposition": "complement",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/content-brief/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/content-strategy/SKILL.md",
+    "name": "content-strategy",
+    "group": "content",
+    "canonical": "content-strategy",
+    "disposition": "complement",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/content-strategy/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/content-translation/SKILL.md",
+    "name": "content-translation",
+    "group": "seo",
+    "canonical": "content-translation",
+    "disposition": "canonical",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/content-translation/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/internal-linking/SKILL.md",
+    "name": "internal-linking",
+    "group": "seo",
+    "canonical": "internal-linking",
+    "disposition": "canonical",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/internal-linking/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/keyword-clustering/SKILL.md",
+    "name": "keyword-clustering",
+    "group": "seo",
+    "canonical": "seo-cluster",
+    "disposition": "complement",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/keyword-clustering/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/llms-txt/SKILL.md",
+    "name": "llms-txt",
+    "group": "geo",
+    "canonical": "geo-optimizer",
+    "disposition": "complement",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/llms-txt/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/optimize-page/SKILL.md",
+    "name": "optimize-page",
+    "group": "seo",
+    "canonical": "seo-page",
+    "disposition": "complement",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/optimize-page/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/schema-markup/SKILL.md",
+    "name": "schema-markup",
+    "group": "seo",
+    "canonical": "seo-schema",
+    "disposition": "complement",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/schema-markup/SKILL.md"
+  },
+  {
+    "repo": "akii-seo-ai-search-optimizer",
+    "path": "skills/seo-audit/SKILL.md",
+    "name": "seo-audit",
+    "group": "seo",
+    "canonical": "seo-audit",
+    "disposition": "complement",
+    "reference": "library/akii-seo-ai-search-optimizer/skills/seo-audit/SKILL.md"
+  },
+  {
+    "repo": "geo-optimizer-skill",
+    "path": "SKILL.md",
+    "name": "geo-optimizer",
+    "group": "geo",
+    "canonical": "geo-optimizer",
+    "disposition": "canonical",
+    "reference": "library/geo-optimizer-skill/SKILL.md"
+  },
+  {
+    "repo": "geo-optimizer-skill",
+    "path": "plugins/geo-optimizer/skills/geo-optimizer/SKILL.md",
+    "name": "geo-optimizer",
+    "group": "geo",
+    "canonical": "geo-optimizer",
+    "disposition": "duplicate",
+    "reference": null
+  }
+]

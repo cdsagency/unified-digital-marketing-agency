@@ -1,0 +1,16 @@
+{
+  "file_count": 3084,
+  "skills_count": 225,
+  "exact_cross_repository_content_groups": 1,
+  "files_in_exact_cross_repository_groups": 2,
+  "similarity_candidates": 10,
+  "same_name_cross_repo_pairs": 4,
+  "by_repo": {
+    "aaron-marketing-skills": 970,
+    "akii-seo-ai-search-optimizer": 46,
+    "claude-seo": 646,
+    "geo-optimizer-skill": 458,
+    "marketingskills": 964
+  },
+  "method": "SHA-256 of actual file bytes or symlink target; cross-repo TF-IDF cosine over skill text with threshold >= 0.27 or identical declared name. Lexical candidates, not semantic duplicate decisions. No content executed."
+}

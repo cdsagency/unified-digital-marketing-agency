@@ -1,0 +1,293 @@
+path,line,source
+CHANGELOG.md,34,"DataForSEO is now the only paid SEO data provider. Without DataForSEO, `/seo backlinks` on a free setup (Common Crawl, verification crawler, Bing) more often reports INSUFFICIENT DATA instead of a backlink health score, because Moz supplied 4 of the 7 scoring factors."
+CHANGELOG.md,144,"variable names no longer cause a bfcache warning or a 25-point deduction. (#534, Afloat16)"
+CHANGELOG.md,148,lose the 25 unload points they were wrongly keeping; `onbeforeunload` stays reported without a
+CHANGELOG.md,231,"spacing between grid points instead of a fixed `15z`, so a business one grid step away is no"
+CHANGELOG.md,246,"scale (`10 x shared / depth`), so two keywords with the same 9 URLs score 10"
+CHANGELOG.md,305,`VERIFIED_LIGHTHOUSE` is 13.8.0. `llms-txt`: HTTP 429 and a body-less 200 score 0 (13.6.0);
+CHANGELOG.md,581,"- `scripts/validate_audit_data.py`: fail-closed Level 1 honesty and fix-kit gate wired into `scripts/google_report.py` (weighted score math, strict `null` precision for unmeasured keywords, live assistant visibility allowlist, JSON-LD `</script>`/`<!--` breakout checks, and CSV formula checks)."
+CHANGELOG.md,583,"- Editorial cover with radial SEO Health Score ring, 7-axis category radar SVG, 4 KPI tiles, executive takeaway, and optional white-label flags (`--prepared-by`, `--client-name`, `--accent-color`)."
+CHANGELOG.md,584,"- Inline SVG body charts (Category Score Breakdown, 2x2 Effort-vs-Impact Quadrant, Severity Distribution, Keyword Opportunity & Intent Mix, PAA Question Coverage, AI Visibility vs. Domain Citation Gap)."
+CHANGELOG.md,742,"lists no longer score. (#489, Afloat16)"
+CHANGELOG.md,929,"including a price or rating of zero. (#448, Afloat16)"
+CHANGELOG.md,1342,- The Indexing API quota link (a 404) now points to the API Console quota
+CHANGELOG.md,1530,monthly users is Google-stated; FTC review penalty unchanged for 2026;
+CHANGELOG.md,1572,"informative audits excluded, pass at score 0.9), with per-audit status and"
+CHANGELOG.md,2152,"- **Lighthouse**: `13.0 (Oct 2025)` → `13.4.0 (June 2026, latest stable)`; corrected the 13.0 description (insight-based audits, not ""reorganized scoring weights""); documented the new **Agentic Browsing** category (created 13.2.0, default 13.3.0, disabled in the PSI REST API in 13.4.0) as a **fractional pass-ratio**, not a 0–100 score. (`agents/seo-performance.md`, `skills/seo/references/cwv-thresholds.md`, `skills/seo-technical/**`)"
+CHANGELOG.md,2304,- **MEDIUM — IPv6 blind spot in Playwright route handler.** Resolver queried only `AF_INET`. Now uses `AF_UNSPEC` to catch dual-stack subresources whose AAAA record points at a private range. Closed in `3c595c2`.
+CHANGELOG.md,2678,- Backlink health score (0-100) with weighted factors
+CHANGELOG.md,2802,"- **GEO weight**: AI Search Readiness weight increased from 5% to 10% in overall SEO Health Score. Technical SEO adjusted to 22%, Content Quality to 23%."
+README.md,77,"The project's own site, [claude-seo.md](https://claude-seo.md), audited with Claude SEO from day one: 10.8K Search Console clicks in its first 12 weeks and a 99 mobile PageSpeed score."
+SECURITY.md,44,"1. **Malicious audit target.** A site the user points claude-seo at attempts to leak local-network or cloud-metadata data via SSRF chains: private IP literals, decimal/hex/octal IPv4, FQDN trailing dot, 30x redirects to private IPs, DNS rebinding (initial public resolution → later private), IPv4-mapped IPv6, dual-stack hosts with one private record."
+SECURITY.md,108,"| `scripts/validate_audit_data.py` | Audit envelope validator (weighted score math, strict unmeasured keyword nulls, fix-kit placeholder checks). |"
+agents/seo-backlinks.md,27,"- At Tier 0, fewer than 4 scoring factors have data, report **INSUFFICIENT DATA**, not a numeric score"
+agents/seo-backlinks.md,47,Apply source confidence when calculating the Backlink Health Score (0-100):
+agents/seo-content.md,14,"2. Run bundled `""${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo"" run content_quality.py <extracted-text-file> --json` (or pipe `extracted_text` via stdin `-`) to measure filler score, AI-pattern hits, information density, and repetition deterministically"
+agents/seo-content.md,103,- Content quality score (0-100) with `content_quality.py` and `metadata_template.py` metrics
+agents/seo-drift.md,46,"- **WARNING**: Title/description changed, CWV regressed >20%, performance score"
+agents/seo-drift.md,47,"dropped 10+ points, OG tags removed, schema modified"
+agents/seo-ecommerce.md,44,1. **Schema completeness** -- missing Product fields = missing rich results (score missing markup normally on hosted stores unless there is evidence of crawler gating; see note below)
+agents/seo-ecommerce.md,50,"Crawler-gated markup: only when there is evidence of crawler gating (a vendor statement that markup is bot-only, or blocked or stripped responses such as HTTP 403/429 challenges or bot-filtered shells, not a normal 200 page without schema), verify with `""${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo"" run gsc_inspect.py <url> --domain <audited-domain> --json` as the automated check (when Search Console is configured) or the Rich Results Test as the manual check before reporting missing or scoring 0. Until verified, report ""not visible to non-crawler fetches; unverified for crawlers"", leave schema unverified rather than 0, and renormalize overall score across verified categories. Without gating evidence, score missing markup normally even on hosted stores. User-agent spoofing is not a substitute."
+agents/seo-geo.md,24,7. Score across 5 heuristic dimensions and generate prioritized recommendations
+agents/seo-geo.md,26,## GEO Health Score (0-100)
+agents/seo-geo.md,68,| Domain Rating (backlinks) | ~0.266 (weak) |
+agents/seo-geo.md,89,"- GEO Readiness Score (0-100, heuristic checklist) with dimension breakdown"
+agents/seo-local.md,16,"6. Assess review health from visible data (rating, count, aggregateRating in schema, response patterns). For healthcare and other regulated verticals, some markets (Singapore, for one) restrict a provider displaying or reproducing reviews or ratings about itself: before recommending `aggregateRating`/`Review` markup or penalising its absence, follow the jurisdiction note in `${CLAUDE_PLUGIN_ROOT}/skills/seo-local/SKILL.md` and ""RESTRICTED BY JURISDICTION"" in `${CLAUDE_PLUGIN_ROOT}/skills/seo-schema/SKILL.md`, and report it as a risk to confirm with counsel, not legal advice"
+agents/seo-local.md,20,## Local SEO Score (0-100)
+agents/seo-local.md,48,- Primary GBP category: **#1 factor** (score: 193). Wrong category = **#1 negative factor** (score: 176)
+agents/seo-local.md,71,- Local SEO Score (0-100) with dimension breakdown
+agents/seo-maps.md,15,5. Score the business on the Maps Health Score rubric
+agents/seo-maps.md,44,## Maps Health Score (0-100)
+agents/seo-maps.md,52,| Competitor Position | 10% | Overpass competitor count (Tier 0); DataForSEO count and relative rating (Tier 1) |
+agents/seo-maps.md,55,"**Tier 0 weight redistribution:** When geo-grid is unavailable, redistribute its 25% across GBP (+10%), Review Health (+10%), Cross-Platform (+5%)."
+agents/seo-maps.md,77,- Maps Health Score (0-100) with dimension breakdown
+agents/seo-performance.md,64,"**Lighthouse 13.5.0** (verified 2026-09-23; the guarded `--local` run pins 13.8.0 since 2026-12-12; check npm for newer 13.x releases): Lighthouse 13.0 (Oct 2025) migrated performance audits to **insight-based audits** aligned with the DevTools Performance panel and removed legacy audits (first-meaningful-paint, font-size, third-party-facades), note the performance *score* is metric-based and was NOT re-weighted. 13.2.0-13.3.0 added and default-enabled a new **Agentic Browsing** category (Chrome 150+; fractional pass-ratio, not 0-100). 13.4.1 enabled it through the PSI API; 13.5.0 (verified 2026-09-23) has seven audits including `ard-schema`. The CLI needs Node.js 22.19 or newer. Agentic Browsing belongs to the `seo-agentic` agent; see `${CLAUDE_PLUGIN_ROOT}/skills/seo-agentic/references/lighthouse-agentic-category.md`. Use Lighthouse as a lab diagnostic: always validate against CrUX field data. When citing a PSI run, report the build from `pagespeed_check.py`'s `lighthouse_version` field rather than assuming the latest release."
+agents/seo-performance.md,97,- Performance score (0-100)
+agents/seo-sxo.md,54,Score the target page across 7 dimensions (100 points total):
+agents/seo-sxo.md,63,"- Score each persona on: Relevance, Clarity, Trust, Action (25 pts each)"
+agents/seo-technical.md,38,- Technical score (0-100)
+docs/COMMANDS.md,77,4. Generates SEO Health Score (0-100) and validates `audit-data.json`
+docs/COMMANDS.md,424,- Rank tracking on a geographic grid (typically 49 points)
+docs/FINAL-VERIFICATION-v2.2.5-2026-08-26.md,9,complete. The score remains below 10/10 because private hosted CI is blocked by
+extensions/banana/references/prompt-adaptation-safety.md,16,"| `(word:1.5)` weight | Descriptive emphasis: ""prominently featuring [word]"" |"
+extensions/dataforseo/skills/seo-dataforseo/SKILL.md,193,"**Output:** Keyword, difficulty score (0-100), interpretation (Easy/Medium/Hard/Very Hard)."
+extensions/shopify/skills/seo-shopify/SKILL.md,145,## Step 4: score and report
+scripts/agent_ux_check.py,20,NOTE: this score is a local 0-100 heuristic and is **distinct** from
+scripts/agent_ux_check.py,22,"**fractional pass-ratio (X of N), not a 0-100 score** (Chrome 150+)."
+scripts/agent_ux_check.py,183,"def score(html_findings: dict, a11y_findings: dict) -> dict:"
+scripts/agent_ux_check.py,184,"""""""Combine HTML + a11y-tree findings into a 0-100 agent-UX score."""""""
+scripts/agent_ux_check.py,185,score = 100
+scripts/agent_ux_check.py,189,"deduction = min(20, html_findings[""div_onclick_widgets""] * 5)"
+scripts/agent_ux_check.py,196,score -= 10
+scripts/agent_ux_check.py,199,"deduction = min(20, html_findings[""inputs_without_label""] * 4)"
+scripts/agent_ux_check.py,208,"deduction = min(20, a11y_findings[""unnamed_interactive""] * 3)"
+scripts/agent_ux_check.py,218,score -= 10
+scripts/agent_ux_check.py,224,"return {""score"": max(0, score), ""issues"": issues}"
+scripts/agent_ux_check.py,273,"scored = score(report[""html_findings""], report[""a11y_findings""])"
+scripts/agent_ux_check.py,295,"sys.exit(0 if report[""score""] is not None else 1)"
+scripts/agent_ux_check.py,304,"print(f""Agent-UX score: {report['score']}/100{score_suffix}"")"
+scripts/agentic_check.py,35,"does not compute a 0-100 score. For the Lighthouse ""Agentic Browsing"" fraction"
+scripts/agentic_check.py,841,"""""""``String.prototype.length``: UTF-16 code units, not code points."""""""
+scripts/agentic_check.py,1277,"audit score 0; warnings alone score 0.9, which still passes. ``infos`` are"
+scripts/agentic_check.py,1433,"kept the ``ai-catalog`` names as legacy locations that score 0.9, treats a"
+scripts/agentic_check.py,1453,"standard = (f""Agentic Resource Discovery (ARD) 0.91; discovery and score follow """
+scripts/content_quality.py,12,- §4.6.6 Lowest rating triggered when
+scripts/content_quality.py,379,# Scale to per-1000 tokens so the score is comparable across page lengths.
+scripts/content_quality.py,500,"print(f""  Filler score:        {result['filler_score']}/100 (higher = worse)"")"
+scripts/content_quality.py,501,"print(f""  AI-pattern score:    {result['ai_pattern_score']}/100 (higher = worse)"")"
+scripts/crux_history.py,5,Fetches up to 25 weekly data points from the Chrome UX Report History API
+scripts/dataforseo_merchant.py,305,"ratings = [p[""rating""] for p in normalized if p[""rating""] > 0]"
+scripts/dataforseo_merchant.py,421,"ratings = [p[""rating""] for p in normalized if p[""rating""] > 0]"
+scripts/dataforseo_normalize.py,309,"""rating"": round(rating_val, 1),"
+scripts/dataforseo_normalize.py,396,"""rating"": round(_safe_float(item.get(""rating"")), 1),"
+scripts/dataforseo_normalize.py,487,"ratings = [p[""rating""] for p in normalized if p.get(""rating"", 0) > 0]"
+scripts/drift_compare.py,344,"""""""WARNING: CWV performance score dropped 10+ points."""""""
+scripts/keyword_discover.py,440,phrase_score[gram] += weight * (1.15 if n == 3 else 1.0)
+scripts/lighthouse_agentic.py,10,"""X of N passed"", not a 0-100 score. The fraction below reproduces"
+scripts/lighthouse_agentic.py,18,passes when its score is at least 0.9.
+scripts/lighthouse_agentic.py,42,last and only score 0.9. A 4xx with no explicit signal is N/A; a 5xx or
+scripts/lighthouse_agentic.py,101,"""Numeric lab CLS. Passes at score 0.9 or higher (about CLS 0.1 or less)."""
+scripts/lighthouse_agentic.py,112,"""signals only score 0.9. A 4xx with no signal is N/A."""
+scripts/lighthouse_agentic.py,565,"pct = f""{round(score * 100)}/100"" if isinstance(score, (int, float)) else ""N/A"""
+scripts/nlp_analyze.py,217,"score = doc_sentiment.get(""score"", 0)"
+scripts/nlp_analyze.py,219,if score > 0.25:
+scripts/nlp_analyze.py,221,elif score < -0.25:
+scripts/nlp_analyze.py,227,"""score"": round(score, 3),"
+scripts/nlp_analyze.py,231,"f""{'Positive' if score > 0 else 'Negative' if score < 0 else 'Neutral'} """
+scripts/nlp_analyze.py,232,"f""(score: {score:.2f}) with """
+scripts/nlp_analyze.py,242,"sent_scores = [s.get(""sentiment"", {}).get(""score"", 0) for s in sentences]"
+scripts/page_checks.py,322,"r""|(?:give|assign|award)\s+(?:this\s+(?:site|page)\s+)?(?:a\s+)?(?:score\s+(?:of\s+)?100|100\s*/\s*100|perfect\s+score)\b"""
+scripts/page_checks.py,1079,"f""none points to {_trim(page_url, 80)}"")"
+scripts/pagespeed_check.py,258,"# Failed and warning audits (score < 0.9, excluding opportunities already captured)"
+scripts/pagespeed_check.py,265,if score >= 0.9:
+scripts/pagespeed_check.py,278,"result[""failed_audits""].sort(key=lambda x: x.get(""score"", 1))"
+scripts/pagespeed_check.py,289,"""pass"": audit[""score""] >= 0.9,"
+scripts/pagespeed_check.py,296,"if audit and audit.get(""score"") is not None and audit[""score""] < 0.9:"
+scripts/pagespeed_check.py,348,"Dictionary with p75 metrics, distributions, collection period, and rating."
+scripts/pagespeed_check.py,436,"rating = rate_metric(metric_name, p75_val)"
+scripts/pagespeed_check.py,618,"print(f""  {cat}: {score}/100"")"
+scripts/pagespeed_check.py,636,"score_pct = f""{a['score']:.0%}"" if a['score'] is not None else ""?"""
+scripts/pagespeed_check.py,640,"notable_diags = [d for d in diags if d.get(""score"") is not None and d[""score""] < 0.9]"
+scripts/pagespeed_check.py,644,"score_pct = f""{d['score']:.0%}"" if d['score'] is not None else ""info"""
+scripts/pagespeed_check.py,660,"print(f""  [{a['score']:.0%}] {a['title']}"")"
+scripts/parse_html.py,206,"r""|(?:give|assign|award)\s+(?:this\s+(?:site|page)\s+)?(?:a\s+)?(?:score\s+(?:of\s+)?100|100\s*/\s*100|perfect\s+score)\b"""
+scripts/parse_html.py,960,"""""""True when ``effective_src`` points to a known analytics/tracking pixel or 1x1 spacer."""""""
+scripts/preload_check.py,46,"""score"": 0..100,"
+scripts/preload_check.py,52,"0  analysis completed (a low score is a finding, not a failed run)"
+scripts/preload_check.py,53,"1  fetch failed, or score below ``--fail-under N`` (opt-in gate)"
+scripts/preload_check.py,329,"# Score: 25 pts each for speculation rules, preload-with-LCP hint,"
+scripts/preload_check.py,331,score = 0
+scripts/preload_check.py,334,score += 25
+scripts/preload_check.py,342,score += 25
+scripts/preload_check.py,350,score += 25
+scripts/preload_check.py,364,score += 25
+scripts/preload_check.py,405,"help=""Exit 1 if the score is below N. Off by default: a successful """
+scripts/preload_check.py,406,"""run exits 0 whatever the score."","
+scripts/preload_check.py,429,"print(f""Score: {result['score']}/100"")"
+scripts/product_matrix.py,379,rating scale (``Rating (out of 5)``).
+scripts/serp_overlap.py,14,"``score = 10 * shared / depth``, so two SERPs with the same 9 URLs score 10,"
+scripts/serp_overlap.py,15,and whenever either SERP has all 10 the score is the raw shared count. Using
+scripts/serp_overlap.py,24,a pair compared below ``SHALLOW_DEPTH`` (7) URLs (one URL then moves the score
+scripts/serp_overlap.py,25,"by 1.5 points or more), a scaled pair whose band differs from the band of its"
+scripts/serp_overlap.py,53,# Below 5 organic URLs one shared result moves the scaled score by 2 or more
+scripts/serp_overlap.py,56,# Below this compared depth one shared URL moves the scaled score by 1.5 points
+scripts/unlighthouse_run.py,177,"`path`, e.g. {""path"": ""/"", ""score"": 0.9, ""performance"": 0.9, ...}."
+scripts/unlighthouse_run.py,178,"- jsonExpanded: nested {""categories"": {key: {""score"": 0.9, ...}}}."
+scripts/validate_audit_data.py,329,"""""""Parse finite numeric weight or percentage string like '22%'. Returns (float_or_None, has_pct)."""""""
+scripts/validate_audit_data.py,343,"""""""Verify category weight sum, bounds, finite numbers, and weighted score arithmetic."""""""
+scripts/validate_audit_data.py,422,"f""Category '{cat_label}' score={s!r} is outside valid [0, 100] range."""
+scripts/validate_audit_data.py,1268,# Check 2: weighted score arithmetic
+scripts/validate_backlink_report.py,224,if factors_with_data < 4 and score is not None:
+scripts/validate_backlink_report.py,228,"""message"": f""Numeric score ({score}/100) produced with only {factors_with_data}/{total_factors} """
+scripts/validate_backlink_report.py,282,"1. Common Crawl is the only source available, but a numeric health score is"
+scripts/validate_backlink_report.py,284,2. A finding is marked `source: not-assessed` yet carries a score.
+skills/seo-agentic/references/agent-friendly-pages.md,109,"Agentic Browsing result, which is a fraction (X of N), not a 0-100 score."
+skills/seo-agentic/references/lighthouse-agentic-category.md,24,"supported modes navigation and snapshot. Seven audit refs, all weight 1:"
+skills/seo-agentic/references/lighthouse-agentic-category.md,32,"| `cumulative-layout-shift` | (none, CLS) | Numeric lab CLS; passes at score 0.9 or higher. |"
+skills/seo-agentic/references/lighthouse-agentic-category.md,34,"| `ard-schema` | agent-discoverability | Validates the ARD manifest. Explicit signals first (robots.txt `Agentmap:`, `<link rel=""ard"">`, HTTP `Link`), then `/.well-known/ard.json`; the legacy `ai-catalog` names are read last and only score 0.9. Errors: 0; warnings, failed advertised locations or a legacy location only: 0.9 (still passes). A 4xx with no signal is N/A; a 5xx or failed fetch is 0. |"
+skills/seo-agentic/references/lighthouse-agentic-category.md,101,- Every other audit adds 1 to N and passes when `score >= 0.9`. An `error`
+skills/seo-agentic/references/lighthouse-agentic-category.md,104,"The JSON field `categories[""agentic-browsing""].score` is a weighted mean, not"
+skills/seo-audit/SKILL.md,26,"- Read `meta` in `{domain}-audit/raw/crawl-summary.json` before delegating. If `crawl_blocked_reason` is set (`robots_status` is `unreachable_disallow_all` or `server_error_disallow_all`; `robots_http_status` and `robots_error` say why), the crawl was blocked and no pages were crawled: stop, tell the user the reason, and do not report the site as empty or score it. `robots_status` `ok` or `unavailable_4xx` (no robots.txt, crawling allowed) is a normal crawl. If `truncated` is true (`depth_limited`, `rate_limited`, the `max_pages` cap or the time limit) or `crawl_complete` is false, say in the report that the crawl was partial, with `pages_crawled` and `errors_count`, and treat site-wide counts as lower bounds. A page record with `truncated_fields` had its `title`, `meta_description` or `h1` text capped; `title_len`, `desc_len` and `h1_count` keep the original sizes."
+skills/seo-audit/SKILL.md,52,"5. **Score & synthesize** -- aggregate into SEO Health Score (0-100) using the weighted table below, apply the 10-principle synthesis framework, and verify every finding cites observed evidence."
+skills/seo-audit/SKILL.md,53,"6. **Persist and validate audit artifacts** -- write all outputs under `{domain}-audit/`, then validate the envelope before reporting with `""${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo"" run validate_audit_data.py {domain}-audit/audit-data.json --output-dir {domain}-audit/ --json` (checks weighted score math, strict `null` precision for unmeasured keyword fields, and fix-kit placeholders; `google_report.py` also runs this check automatically). Numeric keyword metrics pass only when the keyword `data_source` names a measured tool: `gsc`, `google search console`, `search console`, `dataforseo`, `google ads`, `keyword planner`, `bing webmaster`, `ga4` or `google analytics`. With any other source, leave the numeric fields `null`. `summary.health_score` must be a number or `""N/A""`."
+skills/seo-audit/SKILL.md,109,"""score"": 0,"
+skills/seo-audit/SKILL.md,110,"""weight"": 22,"
+skills/seo-audit/SKILL.md,129,"""ai_readiness"": {""summary"": """", ""score"": 0, ""citability_score"": 0, ""agentic_fraction"": """", ""llms_txt"": """", ""crawlers"": {}},"
+skills/seo-audit/SKILL.md,176,"- **`FULL-AUDIT-REPORT.md`**: Answer-first Executive Verdict, upfront Coverage & Data Limitations table, Weighted Score Breakdown, Keyword Opportunities & PAA, Competitor Snapshot & Content Gap Matrix, AI/Agentic Readiness + Search & Entity Grounding Check (WebSearch Proxy) / Live Assistant Visibility Snapshot + Off-Site Entity Consistency, Top 3-5 Inline Copy-Paste Fixes (linking to `{domain}-audit/fixes/`), and evidence-backed Category Findings (Technical, Content, On-Page, Schema, Performance, Images, AI Search, plus Supplementary Backlinks/SXO/Visual)."
+skills/seo-audit/SKILL.md,194,"If Google API credentials are configured (`""${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo"" run google_auth.py --check`), spawn the `seo-google` agent to enrich the audit with real Google field data: CrUX Core Web Vitals (replaces lab-only estimates), GSC URL indexation status, search performance (clicks, impressions, CTR), and GA4 organic traffic trends. The Performance (CWV) category score benefits most from field data."
+skills/seo-audit/references/audit-deliverables.md,28,"""name"": ""Technical SEO"", ""score"": 0, ""weight"": 22,"
+skills/seo-audit/references/audit-deliverables.md,96,"""ai_readiness"": {""summary"": """", ""score"": 0, ""citability_score"": 0, ""agentic_fraction"": """", ""llms_txt"": ""Present|Missing"", ""crawlers"": {}},"
+skills/seo-audit/references/audit-deliverables.md,177,"1. **Executive Verdict (Answer-First):** 3-sentence diagnosis, SEO Health Score (0-100), business type, single biggest lever, and top 3 blockers."
+skills/seo-audit/references/audit-deliverables.md,179,"3. **Weighted Score Breakdown:** Table showing every scored category (normally all 7), weights, raw scores, weighted points, and top takeaway. A Schema category left unverified by crawler gating (see below) is a row reading ""Unverified (weight re-spread)"" here; the HTML/PDF from `google_report.py` lists only scored categories and shows that status under limitations."
+skills/seo-audit/references/audit-deliverables.md,189,"**Crawler-gated markup caveat:** Only when there is evidence of crawler gating (a vendor statement that markup is bot-only, or blocked or stripped responses such as HTTP 403/429 challenges or bot-filtered shells, not a normal 200 page without schema), do not report `Product` / `Offer` (or other) markup as absent from non-crawler fetches alone; verify with `""${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo"" run gsc_inspect.py <url> --domain <audited-domain> --json` as the automated check (when Search Console is configured) or the Rich Results Test as the manual check (or another search engine's equivalent; user-agent spoofing is not a substitute), and until verified report ""not visible to non-crawler fetches; unverified for crawlers"" rather than flagging a defect. Score visible non-gated schema normally without penalizing gated markup as missing; if crawler gating leaves the entire `Schema / Structured Data` category unverified, leave that category out of `categories` in `audit-data.json` (never score it `0`; `validate_audit_data.py` rejects a `null` or text category score) and renormalize its 10% weight across the verified categories: multiply each remaining weight by 100/90 (Technical SEO 24.4, Content Quality 25.6, On-Page SEO 22.2, Performance (CWV) 11.1, AI Search Readiness 11.1, Images 5.6, sum 100) and compute `summary.health_score` from those. Record the unverified status in `limitations`, and show Schema as ""Unverified (weight re-spread)"" in the Weighted Score Breakdown. Without gating evidence, report and score missing markup normally even on hosted stores."
+skills/seo-backlinks/SKILL.md,171,"Calculate a 0-100 score. When mixing sources, apply confidence weighting:"
+skills/seo-backlinks/SKILL.md,184,- **4+ factors with data:** Produce a numeric 0-100 score (redistribute missing weights proportionally)
+skills/seo-backlinks/SKILL.md,185,- **Fewer than 4 factors:** Do NOT produce a numeric score. Instead display:
+skills/seo-backlinks/SKILL.md,187,Backlink Health Score: INSUFFICIENT DATA (X/7 factors scored)
+skills/seo-backlinks/SKILL.md,202,A numeric score with fewer than 4 data sources is **misleading**: it implies poor
+skills/seo-backlinks/SKILL.md,229,### Backlink Health Score: XX/100 (or INSUFFICIENT DATA)
+skills/seo-backlinks/SKILL.md,277,"- [ ] **Health score**: Are 4+ of 7 factors scored? If not, report INSUFFICIENT DATA, never"
+skills/seo-cluster/SKILL.md,103,"the score is `10 x shared / depth` at the longer SERP's depth, so the same"
+skills/seo-cluster/SKILL.md,104,9 URLs score 10. A scaled pair whose band differs from its raw shared count is flagged.
+skills/seo-cluster/SKILL.md,105,Review `needs_review` pairs before acting on them. A null score means a SERP with an error or fewer than 5
+skills/seo-cluster/SKILL.md,109,"| Score (shared, 10-result scale) | Relationship | Action |"
+skills/seo-cluster/references/serp-overlap-methodology.md,60,"`score = 10 x shared / depth` (`observed_shared_count`, `compared_depth`,"
+skills/seo-cluster/references/serp-overlap-methodology.md,61,"`depths`, `scaled` in `pairs`). When either SERP has all 10 the score is the"
+skills/seo-cluster/references/serp-overlap-methodology.md,62,shared count; two SERPs with the same 9 URLs score 10. When both SERPs are short
+skills/seo-cluster/references/serp-overlap-methodology.md,72,cluster. A fractional score goes by the band it falls in: below 7 is not same post.
+skills/seo-cluster/references/serp-overlap-methodology.md,84,"7 URLs, where one URL moves the score by 1.5 points or more, and a pair of"
+skills/seo-cluster/templates/cluster-map.html,63,font-weight: 700;
+skills/seo-cluster/templates/cluster-map.html,90,font-weight: 700;
+skills/seo-cluster/templates/cluster-map.html,182,font-weight: 700;
+skills/seo-cluster/templates/cluster-map.html,218,font-weight: 700;
+skills/seo-cluster/templates/cluster-map.html,456,"+ '<text class=""pillar-label"" x=""' + cx + '"" y=""' + (cy + 12) + '"" style=""font-size:9px;font-weight:400;opacity:0.8"">'"
+skills/seo-content-brief/SKILL.md,50,"- Score each real competitor: Depth (1-10), Formatting (1-10), SEO (1-10), UX (1-10)"
+skills/seo-content-brief/SKILL.md,181,| # | URL | Key H2 Sections | Est. Words | Score | Main Gap |
+skills/seo-content-brief/references/page-type-templates.md,17,| Why choose [brand] | Differentiate | 3-5 bullet points with specifics |
+skills/seo-content-brief/references/page-type-templates.md,51,| Key takeaways | Reusable insight | 3-5 bullet points |
+skills/seo-content-brief/references/page-type-templates.md,146,| Why us (differentiators) | Stand out | 3-5 unique selling points |
+skills/seo-content/SKILL.md,225,### Content Quality Score: XX/100
+skills/seo-dataforseo/SKILL.md,193,"**Output:** Keyword, difficulty score (0-100), interpretation (Easy/Medium/Hard/Very Hard)."
+skills/seo-drift/references/comparison-rules.md,84,### Rule 12: Lighthouse Performance Score Dropped 10+ Points
+skills/seo-drift/references/comparison-rules.md,86,"- **Threshold**: Drop of 10 or more points (e.g., 85 to 74)"
+skills/seo-ecommerce/SKILL.md,91,| Schema completeness | 25% | Required + recommended Product fields (unverified only when evidence of crawler gating exists; exclude 25% weight and renormalize Overall Score across verified categories; see Schema Scoring) |
+skills/seo-ecommerce/SKILL.md,293,"> **Crawler-gated markup:** Some platforms serve `Product` / `Offer` markup only to verified search-engine crawlers (IP / reverse-DNS checked). Only when there is evidence of crawler gating (a vendor statement that markup is bot-only, or blocked or stripped responses such as HTTP 403/429 challenges or bot-filtered shells, not a normal 200 page without schema), verify with `""${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo"" run gsc_inspect.py <url> --domain <audited-domain> --json` as the automated check (when Search Console is configured) or the Rich Results Test as the manual check (or another search engine's equivalent; user-agent spoofing is not a substitute) before scoring schema completeness as 0 or reporting Product markup as missing; until verified, report schema as **""not visible to non-crawler fetches; unverified for crawlers""**, mark Schema completeness as unverified rather than 0, and renormalize Overall Score across verified categories. Without gating evidence, score missing Product markup normally even on hosted stores."
+skills/seo-ecommerce/SKILL.md,398,### Overall Score: XX/100
+skills/seo-ecommerce/references/marketplace-endpoints.md,29,"- `rating` -- product rating (float, 0-5)"
+skills/seo-ecommerce/references/marketplace-endpoints.md,77,"- `rating` -- star rating (float, 0-5)"
+skills/seo-ecommerce/references/marketplace-endpoints.md,111,| Rating | Integer or float | Float rounded to 1 decimal |
+skills/seo-ecommerce/references/product-comparison-matrix.md,59,"`Weight [kg]`, `Price (EUR)`, `Speed (km/h)` and `Rating (out of 5)` state a"
+skills/seo-ecommerce/references/product-comparison-matrix.md,68,"(`Range (km)`, `Weight [kg]`) or next to the value (`410 km`). A value in"
+skills/seo-flow/references/prompts/win/bofu-page-brief-generator.md,42,"3. Objections, hesitation points, and missing clarity."
+skills/seo-flow/references/prompts/win/bofu-page-brief-generator.md,47,"Return: page goal, search/conversion intent, primary audience, buyer questions, objections, recommended H1, section outline, proof points, CTA strategy, FAQ topics, and tracking notes for form, call, chat, and qualified-lead measurement. Flag missing inputs."
+skills/seo-flow/references/prompts/win/conversion-audit-prompt.md,39,2. Common objections and hesitation points.
+skills/seo-geo/SKILL.md,64,| Domain Rating (backlinks) | ~0.266 (weak) |
+skills/seo-geo/SKILL.md,72,"The category weights below (25/20/15/20/20) are this skill's own heuristic for prioritizing a checklist, not a measured model. Never present the resulting score as a predicted citation rate."
+skills/seo-geo/SKILL.md,74,### 1. Citability Score (25%)
+skills/seo-geo/SKILL.md,240,"Read `references/llmstxt-evidence.md` for the primary-source evidence (Mueller, Illyes, SE Ranking 300k-domain study, OtterlyAI server-log audit) on why `/llms.txt` is not currently a citation lever for major AI search systems. claude-seo reports presence but assigns no citation-ranking weight."
+skills/seo-geo/SKILL.md,348,1. **GEO Readiness Score: XX/100** (a heuristic checklist score; see the note under GEO Analysis Criteria)
+skills/seo-geo/SKILL.md,349,"2. **Platform breakdown** (Google AIO, ChatGPT, Perplexity): give a score only for platforms measured with a tool (for example DataForSEO AI Optimization); otherwise report qualitative readiness and say it was not measured"
+skills/seo-geo/references/llmstxt-evidence.md,55,"Last verified: 2026-09-23. Lighthouse's Agentic Browsing category does score llms.txt (see `seo-agentic`); that is a lab check, not a Google Search signal."
+skills/seo-google/assets/templates/cwv-audit-report.md,10,| Metric | p75 Value | Rating | Good Threshold | Distribution |
+skills/seo-google/references/keyword-planner-api.md,21,- `competition_index`: 0-100 competition score
+skills/seo-google/references/nlp-api.md,38,"- `salience`: Importance score (0-1, higher = more relevant)"
+skills/seo-google/references/nlp-api.md,45,- **Score**: -1.0 (negative) to +1.0 (positive)
+skills/seo-google/references/nlp-api.md,47,"- Neutral content: score ~0, low magnitude"
+skills/seo-google/references/nlp-api.md,48,"- Mixed content: score ~0, HIGH magnitude (both positive and negative)"
+skills/seo-google/references/pagespeed-crux-api.md,34,"""performance"": { ""score"": 0.85 },"
+skills/seo-google/references/pagespeed-crux-api.md,35,"""accessibility"": { ""score"": 0.92 },"
+skills/seo-google/references/pagespeed-crux-api.md,36,"""best-practices"": { ""score"": 0.88 },"
+skills/seo-google/references/pagespeed-crux-api.md,37,"""seo"": { ""score"": 0.95 }"
+skills/seo-hreflang/SKILL.md,243,**Output:** Cultural Adaptation Score per language version (0-100) with specific findings.
+skills/seo-hreflang/references/content-parity.md,67,Score out of 100:
+skills/seo-hreflang/references/content-parity.md,68,- Page existence parity: 30 points
+skills/seo-hreflang/references/content-parity.md,69,"- SEO element parity (title, meta, schema): 30 points"
+skills/seo-hreflang/references/content-parity.md,70,"- Content structure parity (sections, images, FAQ): 25 points"
+skills/seo-hreflang/references/content-parity.md,71,- Freshness parity: 15 points
+skills/seo-image-gen/references/prompt-adaptation-safety.md,16,"| `(word:1.5)` weight | Descriptive emphasis: ""prominently featuring [word]"" |"
+skills/seo-local/SKILL.md,23,| GBP signals share of local pack weight | 32% | Whitespark 2026 |
+skills/seo-local/SKILL.md,80,"Primary category is the **single most important local pack factor** (Whitespark #1, score: 193). Incorrect primary category is the **#1 negative factor** (score: 176)."
+skills/seo-local/SKILL.md,104,"- Star rating (31% of consumers only use 4.5+, 68% only use 4+, BrightLocal 2026)"
+skills/seo-local/SKILL.md,268,1. **Local SEO Score: XX/100** with dimension breakdown table
+skills/seo-local/SKILL.md,272,"5. **Review health snapshot** (rating, count, velocity indicators, response patterns)"
+skills/seo-maps/SKILL.md,81,"2. Generate grid points (default: 7x7, 5km radius) using Haversine offset formula"
+skills/seo-maps/SKILL.md,99,Grid: 7x7 (49 points) | Keywords: [N] | Est. cost: $[amount]
+skills/seo-maps/SKILL.md,127,"3. Score each field: Present + Optimized = 2pts, Present = 1pt, Missing = 0pts"
+skills/seo-maps/SKILL.md,128,4. Apply industry-specific weight multipliers
+skills/seo-maps/SKILL.md,151,4. Analyze rating distribution: healthy = bell curve skewed to 5-star
+skills/seo-maps/SKILL.md,185,"3. Compare: rating, review count, categories, photos, attributes"
+skills/seo-maps/SKILL.md,186,4. Calculate competitive density score: competitors per km^2
+skills/seo-maps/SKILL.md,257,1. **Maps Health Score: XX/100** with dimension breakdown table
+skills/seo-maps/SKILL.md,261,"5. **Review intelligence**: velocity chart, rating distribution, response rate, cross-platform comparison"
+skills/seo-maps/SKILL.md,262,"6. **Competitor landscape**: count in radius, top 5 by rating/reviews, competitive density"
+skills/seo-page/SKILL.md,137,Overall Score: XX/100
+skills/seo-programmatic/SKILL.md,37,"- **Variable injection points**: Title, H1, body sections, meta description, schema"
+skills/seo-programmatic/SKILL.md,80,| Unique content per page | <40% | ❌ Flag as thin content (likely penalty risk) |
+skills/seo-programmatic/SKILL.md,150,### Programmatic SEO Score: XX/100
+skills/seo-schema/SKILL.md,87,"- Reg 2: a ""review"" ""includes an opinion, expressed using a numerical or other system of rating, of"
+skills/seo-shopify/SKILL.md,145,## Step 4: score and report
+skills/seo-sxo/SKILL.md,25,A page can score 95/100 on technical SEO and still fail to rank because it is the
+skills/seo-sxo/SKILL.md,131,"**Total: 0-100 SXO Gap Score** (lower = larger gap, higher = better alignment)"
+skills/seo-sxo/SKILL.md,141,"2. For each persona, score the target page on 4 dimensions (25 pts each):"
+skills/seo-sxo/SKILL.md,180,- A page can score 95 SEO + 30 SXO = technically perfect but strategically misaligned
+skills/seo-sxo/SKILL.md,217,### 4. Gap Analysis (SXO Score: XX/100)
+skills/seo-sxo/references/persona-scoring.md,41,"Score each persona on 4 dimensions. Maximum 25 points each, 100 total per persona."
+skills/seo-sxo/references/persona-scoring.md,126,"- If SERP shows 70% informational intent, weight informational personas higher"
+skills/seo-sxo/references/persona-scoring.md,134,1. **Weakest persona with highest search volume weight** = biggest opportunity
+skills/seo-sxo/references/persona-scoring.md,145,| [Name] | XX/25 | XX/25 | XX/25 | XX/25 | XX/100 | [Rating] |
+skills/seo-technical/SKILL.md,158,"> **Page experience is guidance, not a single ranking system.** Only **Core Web Vitals** feeds ranking directly; **HTTPS** is a confirmed but lightweight signal (Google called it very lightweight when it was announced in 2014). Relevance can still win even when page experience is sub-par, so don't over-weight security headers. Note: the standalone **Page Experience report was removed** from Search Console (monitor via the Core Web Vitals + HTTPS reports)."
+skills/seo-technical/SKILL.md,213,"a 0-100 score), the accessibility tree for agents, AI agent access policy,"
+skills/seo-technical/SKILL.md,226,The Agent-UX 0-100 score above is a local heuristic. Keep it distinct from the
+skills/seo-technical/SKILL.md,233,### Technical Score: XX/100
+skills/seo-technical/references/stack-cve-exposure.md,25,"- **Severity:** both Critical, CVSS v4.0 base score 9.2."
+skills/seo/SKILL.md,227,### SEO Health Score (0-100)
+skills/seo/references/backlink-quality.md,56,| 50%+ links lost in 1 month | Penalty or site issues | Check GSC for manual actions |
+skills/seo/references/cwv-thresholds.md,112,"- **Lighthouse 13.5.0** (verified 2026-09-23; the guarded `--local` run pins 13.8.0 since 2026-12-12; check npm for newer 13.x releases): Lighthouse 13.0 (Oct 2025) migrated performance audits to **insight-based audits** aligned with the DevTools Performance panel and removed legacy audits (first-meaningful-paint, font-size, third-party-facades). The performance *score* remains metric-based and was **not** re-weighted. 13.2.0-13.3.0 added and default-enabled a new **Agentic Browsing** category (Chrome 150+; fractional pass-ratio). 13.4.1 enabled it through the PSI API; the CLI needs Node.js 22.19 or newer. Details: `${CLAUDE_PLUGIN_ROOT}/skills/seo-agentic/references/lighthouse-agentic-category.md`. Lighthouse is a lab tool (simulated conditions): always cross-reference with CrUX field data."
+skills/seo/references/eeat-framework.md,39,## Experience (claude-seo internal scoring weight: 20%)
+skills/seo/references/eeat-framework.md,59,## Expertise (claude-seo internal scoring weight: 25%)
+skills/seo/references/eeat-framework.md,79,## Authoritativeness (claude-seo internal scoring weight: 25%)
+skills/seo/references/eeat-framework.md,100,## Trustworthiness (claude-seo internal scoring weight: 30%)
+skills/seo/references/local-schema-types.md,131,"**Jurisdiction check before `aggregateRating` or `review`**: some healthcare advertising regimes restrict a provider displaying or reproducing reviews or ratings about itself, separately from Google's eligibility rules. Singapore is one: Healthcare Services (Advertisement) Regulations 2021 reg 14(1) says a licensee ""must not display, publish or disseminate a review or testimonial, or an endorsement"" except as reg 14 allows (organic patient reviews given directly to it, not reproduced), and reg 2 counts ""an opinion, expressed using a numerical or other system of rating"" as a review. Confirm the market's rules (with counsel; this is not legal advice) before recommending either property. Details: `seo-schema` ""RESTRICTED BY JURISDICTION""."
+skills/seo/references/local-seo-signals.md,32,1. Primary GBP category (score: 193)
+skills/seo/references/local-seo-signals.md,33,2. Keywords in GBP business title (score: 181)
+skills/seo/references/local-seo-signals.md,34,3. Proximity of address to search point (score: 176)
+skills/seo/references/local-seo-signals.md,50,1. Incorrect primary category (score: 176) -- single worst mistake
+skills/seo/references/local-seo-signals.md,51,2. Duplicate profiles at same address (score: 142)
+skills/seo/references/maps-api-endpoints.md,38,"**Critical for geo-grid:** Use `location_coordinate` to simulate searches from specific GPS points. Format: `""40.7128,-74.0060,15z""`. For a geo-grid, set the zoom from the spacing between grid points rather than a fixed 15z (see ""Set the zoom from the grid spacing"" in maps-geo-grid.md)."
+skills/seo/references/maps-api-endpoints.md,42,"`cid`, `place_id`, `feature_id`, `title`, `domain`, `url`, `category`, `additional_categories`, `address`, `phone` (via `contact_info` array), `rating.value`, `rating.votes_count`, `rating.rating_distribution` (1-5 star breakdown), `price_level`, `attributes` (grouped: accessibility, payments, children), `work_time` (per-day timetable + `current_status`), `popular_times` (hourly by day), `latitude`, `longitude`, `local_business_links` (booking, menu, order URLs)"
+skills/seo/references/maps-gbp-checklist.md,20,Total possible: 50 points. Normalize to 0-100 scale: `(score / 50) * 100`
+skills/seo/references/maps-gbp-checklist.md,33,| 6 | **Website URL** | 2 | Points to correct page (not strongest page -- Diversity Update risk) |
+skills/seo/references/maps-gbp-checklist.md,37,**Subtotal: 16 points (8 fields)**
+skills/seo/references/maps-gbp-checklist.md,54,**Subtotal: 16 points (8 fields)**
+skills/seo/references/maps-gbp-checklist.md,70,| 25 | **Q&A engagement** | 2 | Score only when public Q&A still shows for the listing; otherwise mark N/A and check website FAQ coverage instead. Google's Q&A API was discontinued 2025-11-03 |
+skills/seo/references/maps-gbp-checklist.md,72,**Subtotal: 18 points (9 fields)**
+skills/seo/references/maps-gbp-checklist.md,158,Google Verified badge is active (2 points). `false` means the listing is
+skills/seo/references/maps-gbp-checklist.md,159,"unclaimed (0 points). If `is_claimed` is absent, record Unknown (manual check required)"
+skills/seo/references/maps-gbp-checklist.md,162,scale and `(score / 50) * 100` normalization stay as they are.
+skills/seo/references/maps-geo-grid.md,18,"2. Define grid size (e.g., 7x7 = 49 points) and radius in km"
+skills/seo/references/maps-geo-grid.md,20,4. Generate grid points using offset formula:
+skills/seo/references/maps-geo-grid.md,104,found as `depth + 1` (21 at `depth: 20`). An average over found points only makes a
+skills/seo/references/maps-geo-grid.md,135,"- **Average Rank**: Mean position across all grid points (lower = better), with a not-found point counted as `depth + 1` (21 at `depth: 20`)"
+skills/seo/references/maps-geo-grid.md,136,"- **Visibility Score**: Weighted average where top 3 = 3pts, 4-10 = 1pt, 10+ = 0pts"
+skills/seo/references/maps-geo-grid.md,160,SoLV: 57% (28/49 grid points in top 3)
+skills/seo/references/maps-geo-grid.md,194,Grid: 7x7 (49 points)

@@ -1,0 +1,510 @@
+[
+  {
+    "path": "ad/activate/conversion-value-mapper/SKILL.md",
+    "hits": [
+      {
+        "line": 40,
+        "text": "- **Promotes**: the approved value model (net-value formula, proxy values, dynamic-vs-static decision) and any value-integrity blockers (values missing, margin unknown, count-vs-value mismatch) to `memory/hot-cache.md` and `memory/open-loops.md`."
+      },
+      {
+        "line": 67,
+        "text": "After delivering, ask \"Save these results for future sessions?\" If yes, write the value-model spec and value QA sheet to `memory/ad/conversion-value-mapper/YYYY-MM-DD-<topic>.md`, promote the approved value model (net-value formula, proxy values, dynamic-vs-static decision) and any value-integrity blockers to `memory/hot-cache.md`, and add unresolved fixes to `memory/open-loops.md`. Do not write memory without asking."
+      }
+    ]
+  },
+  {
+    "path": "ad/research/product-feed-optimizer/references/feed-title-patterns.md",
+    "hits": [
+      {
+        "line": 15,
+        "text": "## Title formula by vertical"
+      },
+      {
+        "line": 19,
+        "text": "| Vertical | Formula (front → back) | Example shape |"
+      },
+      {
+        "line": 40,
+        "text": "- [ ] `title` — front-loaded per the vertical formula"
+      },
+      {
+        "line": 107,
+        "text": "**After** — front-loaded per the apparel formula, promo removed, attributes filled, hygiene reconciled:"
+      }
+    ]
+  },
+  {
+    "path": "email/deliver/send-experiment-designer/SKILL.md",
+    "hits": [
+      {
+        "line": 42,
+        "text": "I have a 2×2 subject × CTA multivariate idea and a hold-out. Build the variant matrix, sample size per cell, and run duration. Baseline click 2.1%."
+      },
+      {
+        "line": 87,
+        "text": "- **`multivariate`** — cross 2+ factors, one variable held distinct per cell, only when the list is large enough to power **every** cell (see step 5): a 2×2 subject×CTA test is 4 cells, each needing a full sample. If underpowered, collapse to `a-b` per step 6."
+      }
+    ]
+  },
+  {
+    "path": "influencer/report/performance-analyzer/references/analysis-templates.md",
+    "hits": [
+      {
+        "line": 275,
+        "text": "**Rubric/calculation ref**: [supplied rubric + inputs + formula, or none]"
+      }
+    ]
+  },
+  {
+    "path": "influencer/report/report-generator/references/report-templates.md",
+    "hits": [
+      {
+        "line": 63,
+        "text": "| **Net return under declared formula** | $[X] (`roi_artifact_ref`) |"
+      },
+      {
+        "line": 502,
+        "text": "**User**: \"Create an executive report for Holiday Campaign 2024. `roi-ref-01` already contains $50K spend, $165K attributed revenue, $115K net return under its declared formula, 230% arithmetic ROI, and 3.3:1 ROAS. `performance-ref-01` contains 3.5M reach across 15 opaque creator refs and the target deltas. Targets were $100K attributed revenue, 2:1 ROAS, and 2M reach. No segmented breakdown, incrementality study, or reallocation rule is included.\""
+      },
+      {
+        "line": 521,
+        "text": "| **Net return under declared formula (`roi-ref-01`)** | **$115,000** |"
+      }
+    ]
+  },
+  {
+    "path": "influencer/report/roi-calculator/SKILL.md",
+    "hits": [
+      {
+        "line": 42,
+        "text": "1. At least one ROI methodology is computed with the inputs and formula shown."
+      },
+      {
+        "line": 69,
+        "text": "2. **Calculate direct ROI** — Simple ROI = (Revenue − Investment) / Investment × 100; ROAS = Revenue / Investment. Call the difference **net return under the declared formula**, not profit, unless the revenue attribution and complete cost basis are verified. State positive/zero/negative arithmetic return and a separate profitability-verification status. ([template](references/roi-templates.md#step-2--direct-roi-calculation))"
+      },
+      {
+        "line": 89,
+        "text": "For a multi-creator campaign, the gate scores each creator partnership separately; a budget-weighted mean of the per-partnership SQS values may summarize the campaign but never replaces the per-partnership diagnosis. This skill supplies the per-partnership Return evidence; it does not aggregate or roll up a composite."
+      },
+      {
+        "line": 93,
+        "text": "For every formula in this skill, verify the denominator is numeric and strictly greater than zero. If investment, impressions, reach, engagements, views, clicks, acquisitions, customers, or another required denominator is zero, negative, missing, or incompatible with the numerator window, report the ratio as `undefined` and return `NEEDS_INPUT` for that metric. Never silently divide by zero, coerce it, or substitute a nominal value."
+      },
+      {
+        "line": 115,
+        "text": "- **Net return under the declared formula**: $47,000"
+      },
+      {
+        "line": 131,
+        "text": "Supplied revenue exceeds supplied investment under the declared formula, but no complete cost basis, attribution source/window, source-dated peer target, or incrementality evidence was provided. Do not infer profit, benchmark outperformance, or causal lift, and do not authorize a scale decision from this read alone; obtain verified conversions, attribution evidence, complete costs, and the campaign owner's precommitted decision rule first."
+      }
+    ]
+  },
+  {
+    "path": "influencer/report/roi-calculator/references/roi-templates.md",
+    "hits": [
+      {
+        "line": 50,
+        "text": "**Formula**: (Revenue - Investment) / Investment × 100"
+      },
+      {
+        "line": 55,
+        "text": "Net return under declared formula: $[X]"
+      },
+      {
+        "line": 63,
+        "text": "**Formula**: Revenue / Investment"
+      },
+      {
+        "line": 78,
+        "text": "| Net return under declared formula | $[X] | Not applicable | Descriptive |"
+      },
+      {
+        "line": 94,
+        "text": "**Formula**: Impressions × declared comparable CPM / 1000"
+      },
+      {
+        "line": 105,
+        "text": "**Formula**: Engagements × Cost per Engagement"
+      },
+      {
+        "line": 148,
+        "text": "| Metric | Formula | Result | Declared target (source/date) | Comparison |"
+      },
+      {
+        "line": 268,
+        "text": "**Formula**: ((New Customers × Avg LTV) - Investment) / Investment × 100"
+      },
+      {
+        "line": 404,
+        "text": "**Net return under declared formula**: $[X]"
+      },
+      {
+        "line": 444,
+        "text": "- **Net return under the declared formula**: $47,000"
+      },
+      {
+        "line": 460,
+        "text": "Supplied attributed revenue exceeds supplied campaign spend under the declared formula, but no source-dated target, complete cost basis, attribution evidence, or incrementality evidence was provided. Do not infer profitability, causal lift, benchmark outperformance, or authorize a scale decision from this read alone; obtain verified conversions, sources/windows, attribution evidence, and the campaign owner's precommitted decision rule first."
+      }
+    ]
+  },
+  {
+    "path": "influencer/scout/fit-scorer/SKILL.md",
+    "hits": [
+      {
+        "line": 11,
+        "text": "when_to_use: \"Use when a user has a shortlist of influencers and needs an objective, weighted score to prioritize outreach, choose between candidates, justify a selection to stakeholders, set consistent evaluation standards, compare creators across niches or platforms, or build long-term partner tiers. Activates on requests like score @handle for our brand, compare and rank these creators, or which of these is the best fit.\""
+      }
+    ]
+  },
+  {
+    "path": "influencer/target/budget-optimizer/SKILL.md",
+    "hits": [
+      {
+        "line": 43,
+        "text": "2. Every projected metric includes its formula, input refs, evidence window, and Measured / User-provided / Estimated label."
+      },
+      {
+        "line": 74,
+        "text": "4. **Project returns** — record each formula and input ref. Keep EMV as a separate media-equivalency scenario; never add it to attributed revenue or count it as cash return. Report `ROAS = attributed revenue / spend` as `x:1`; report arithmetic ROI as `(attributed revenue - spend) / spend × 100%`; do not claim profitability or incrementality without the required evidence. Template: [§Step 4](references/templates.md#step-4--return-projections)."
+      }
+    ]
+  },
+  {
+    "path": "influencer/target/budget-optimizer/references/templates.md",
+    "hits": [
+      {
+        "line": 100,
+        "text": "| Metric | Projection | Formula | Input refs | Window | Label |"
+      },
+      {
+        "line": 102,
+        "text": "| Total Reach | [X/TBD] | [formula] | [refs] | [window] | [label] |"
+      },
+      {
+        "line": 105,
+        "text": "| Video Views | [X/TBD] | [formula] | [refs] | [window] | [label] |"
+      }
+    ]
+  },
+  {
+    "path": "influencer/target/competitor-tracker/SKILL.md",
+    "hits": [
+      {
+        "line": 51,
+        "text": "Tier 1 can produce the tracking schema and exact collection/query plan. Named partners, campaigns, current activity, content patterns, and performance facts require dated user records, public-post evidence, or live connector results. Without them, return `NEEDS_INPUT`; do not reconstruct a roster or strategy from general knowledge. Estimates require an explicit formula and input refs and are never partnership facts."
+      },
+      {
+        "line": 73,
+        "text": "5. **Estimate performance** — only when the formula, source inputs, compatibility, and window are declared. Otherwise leave metrics `TBD/NEEDS_INPUT`. ([template](references/templates.md#5-estimate-performance))"
+      }
+    ]
+  },
+  {
+    "path": "influencer/target/competitor-tracker/references/templates.md",
+    "hits": [
+      {
+        "line": 3,
+        "text": "Fill-in templates for each Instructions step in [../SKILL.md](../SKILL.md), plus extended usage notes and a worked example. Every factual partnership/campaign row needs `source_ref`, `observed_at`, and a measurement window. Estimates also need a formula and input refs. If dated evidence is absent, return the collection plan with `NEEDS_INPUT`; never fill from memory. Durable creator identity is always opaque `creator_ref`; raw names, handles, URLs, and contacts are transient lookup inputs. Exclusivity is confirmed only by explicit signed or official source evidence and is never inferred."
+      }
+    ]
+  },
+  {
+    "path": "launch/mobilize/press-media-relations/SKILL.md",
+    "hits": [
+      {
+        "line": 62,
+        "text": "5. **Draft the press release** — benefit-led headline on the formula \"[Product] helps you X\"; dateline; a 2–5 sentence lede answering who/what/when/why-it-matters; feature paragraphs; a Pricing & Availability section; boilerplate; media contact. A press release is a factual document, not ad copy. **Red lines: never fabricate a quote or a number.** Quotes come from named people who approved them; every product/comparative claim must match `memory/claims/claims-ledger.md` or be marked [needs source] and submitted to `memory/events/claims.ndjson` via an authorized `operation: propose` request to `registry-events.py` — this skill does not adjudicate claims."
+      }
+    ]
+  },
+  {
+    "path": "references/capability-profiles.md",
+    "hits": [
+      {
+        "line": 24,
+        "text": "archives contain the same 120 skills, preserve every 4×4 discipline loop and"
+      }
+    ]
+  },
+  {
+    "path": "references/core-eeat-benchmark.md",
+    "hits": [
+      {
+        "line": 164,
+        "text": "- **Comparable overall** = Σ (dimension score × declared content-profile weight), emitted only when all applicable profile items are observed"
+      }
+    ]
+  },
+  {
+    "path": "references/platforms/linkedin.md",
+    "hits": [
+      {
+        "line": 58,
+        "text": "| Single / link preview | 1200×627 (1.91:1) |"
+      },
+      {
+        "line": 59,
+        "text": "| Square | 1200×1200 |"
+      }
+    ]
+  },
+  {
+    "path": "references/platforms/wechat.md",
+    "hits": [
+      {
+        "line": 13,
+        "text": "| First-article cover | 2.35:1 (900×383 recommended) | Measured — editor guidance |"
+      },
+      {
+        "line": 32,
+        "text": "- **Format:** 9:16 vertical, 1080×1920 recommended; horizontal 16:9 accepted but renders smaller in feed (Measured — upload guidance / product behavior)."
+      },
+      {
+        "line": 67,
+        "text": "- [ ] 视频号: 9:16 at 1080×1920, hook in the first 2 seconds, livestream 预约 card linked if applicable"
+      }
+    ]
+  },
+  {
+    "path": "references/platforms/x.md",
+    "hits": [
+      {
+        "line": 73,
+        "text": "- Link-preview cards (og:image, title ≤70 chars, description ≤200 chars, 1200×628 image) reportedly lift CTR. Set them on the destination page so the reply-link renders well."
+      },
+      {
+        "line": 79,
+        "text": "| Single image (no crop) | 1200×675 (16:9) |"
+      },
+      {
+        "line": 80,
+        "text": "| Square | 800×800 |"
+      },
+      {
+        "line": 81,
+        "text": "| Profile | 400×400 |"
+      },
+      {
+        "line": 82,
+        "text": "| Header | 1500×500 (3:1) |"
+      }
+    ]
+  },
+  {
+    "path": "references/platforms/xiaohongshu.md",
+    "hits": [
+      {
+        "line": 15,
+        "text": "| Cover / artboard | 3:4 vertical fills the double-column feed card without cropping; 1242×1660 px is the standard artboard; 1:1 and 4:3 also accepted but render smaller | Measured (3:4 card render — product behavior) / Estimated (1242×1660 — designer-community convention) |"
+      },
+      {
+        "line": 28,
+        "text": "- The **CES scoring formula** (like +1, save +1, comment +4, share +4, follow +8) circulating in Chinese marketing blogs (运营派, 知乎, 生财有术 threads). Directionally plausible (comments/saves > likes), numerically unverified."
+      }
+    ]
+  },
+  {
+    "path": "references/roas-benchmark.md",
+    "hits": [
+      {
+        "line": 60,
+        "text": "Per item: Pass = 10, Partial = 5, Fail = 0. The Paid Ads Index (`RQS`) is the floor-rounded profile-weighted mean after 100% applicable evidence coverage. `RQS` is not the literal ROAS ratio and profiles are not interchangeable."
+      }
+    ]
+  },
+  {
+    "path": "references/scoring-semantics.md",
+    "hits": [
+      {
+        "line": 95,
+        "text": "For STAR, score each creator partnership separately — the creator, their deliverable, and the attributed outcome — under its own goal, `assessment_time`, `observed_at`, and catalog version. A budget-weighted mean of the per-partnership SQS may summarize a multi-creator campaign but never replaces the per-partnership diagnosis. Forecast and actual reads never mix."
+      }
+    ]
+  },
+  {
+    "path": "references/send-benchmark.md",
+    "hits": [
+      {
+        "line": 59,
+        "text": "Per item: Pass = 10, Partial = 5, Fail = 0. `EQS` is the floor-rounded profile-weighted mean after 100% applicable evidence coverage. Profiles are separate measurement contracts, not labels pasted onto one universal program."
+      }
+    ]
+  },
+  {
+    "path": "references/skill-contracts/budget-optimizer.json",
+    "hits": [
+      {
+        "line": 48,
+        "text": "\"text\": \"2. Every projected metric includes its formula, input refs, evidence window, and Measured / User-provided / Estimated label.\""
+      },
+      {
+        "line": 66,
+        "text": "\"done_when\": \"1. Allocation sums to 100% of the stated budget; any contingency amount follows a user rule or a source-dated planning anchor rather than a repository default.\\n  2. Every projected metric includes its formula, input refs, evidence window, and Measured / User-provided / Estimated label.\\n  3. One recommended scenario is named with its rationale, or the numerical scenario remains `NEEDS_INPUT` with an exact evidence-request plan.\","
+      }
+    ]
+  },
+  {
+    "path": "references/skill-contracts/fit-scorer.json",
+    "hits": [
+      {
+        "line": 532,
+        "text": "\"when_to_use\": \"Use when a user has a shortlist of influencers and needs an objective, weighted score to prioritize outreach, choose between candidates, justify a selection to stakeholders, set consistent evaluation standards, compare creators across niches or platforms, or build long-term partner tiers. Activates on requests like score @handle for our brand, compare and rank these creators, or which of these is the best fit.\""
+      }
+    ]
+  },
+  {
+    "path": "references/skill-contracts/roi-calculator.json",
+    "hits": [
+      {
+        "line": 18,
+        "text": "\"text\": \"1. At least one ROI methodology is computed with the inputs and formula shown.\""
+      },
+      {
+        "line": 111,
+        "text": "\"done_when\": \"1. At least one ROI methodology is computed with the inputs and formula shown.\\n  2. Each headline metric is stated against a declared, source-dated comparison target; no universal benchmark is invented.\\n  3. A bottom-line arithmetic assessment and 1-3 recommendations are written. Call the campaign profitable only when attributed revenue and a complete campaign cost basis are verified; otherwise state that profitability is unverified.\\n  4. Every denominator is verified numeric and `> 0`; zero, negative, missing, or incompatible denominators yield `undefined`/`NEEDS_INPUT`, never a ratio.\","
+      }
+    ]
+  },
+  {
+    "path": "references/skill-contracts/social-creative-builder.json",
+    "hits": [
+      {
+        "line": 294,
+        "text": "\"description\": \"Use when the user asks to \\\"turn this idea into posts for every platform\\\", \\\"write the X thread / LinkedIn post / 小红书 note\\\", or \\\"spec the carousel slides\\\"; turns one idea into N platform-native ready-to-paste packages — post/thread, caption, Threads text, 小红书 note, link post with first-comment placement — each adapted per the dated platform norm card (never verbatim cross-posting), every product claim held to approved claims-ledger wording or flagged [needs source], every variant tagged {formula | hook family | CTA type | signal optimized}, plus a carousel slide-spec mode (intro/content/outro slide roles, per-element char budgets, 小红书 3:4 / IG 4:5 / LinkedIn document PDF artboards, text-safe-zone + alt-text checklist). Not for creator deliverable briefs — use brief-generator; not for repurposing existing assets with paid boost — use content-amplifier. 社媒文案/一稿多发改写/小红书笔记/轮播图脚本\","
+      }
+    ]
+  },
+  {
+    "path": "references/star-benchmark.md",
+    "hits": [
+      {
+        "line": 13,
+        "text": "Score one creator partnership — the creator, their deliverable, and the attributed campaign outcome — for one `goal`, `assessment_time`, `platform`, and `market`. Suitability is read pre-engagement (Scout), Trust and Appeal pre-publish (Activate), and Return after the campaign (Report); a change in those fields creates a different run. Forecast and actual reads never merge. For a multi-creator campaign, score each partnership separately; a budget-weighted mean of the partnership scores may summarize but never replaces the per-partnership diagnosis."
+      }
+    ]
+  },
+  {
+    "path": "scripts/bump-release.py",
+    "hits": [
+      {
+        "line": 47,
+        "text": "\"mandatory 4×4 discipline loops, eight commands, framework IDs, routes, \""
+      }
+    ]
+  },
+  {
+    "path": "scripts/golden-auditor-math.py",
+    "hits": [
+      {
+        "line": 135,
+        "text": "\"STAR exact profile-weighted mean is floored only after dimension rollup\", failures,"
+      }
+    ]
+  },
+  {
+    "path": "scripts/skill-dashboard.py",
+    "hits": [
+      {
+        "line": 1237,
+        "text": "h1,h2,h3 { font-weight:650; }"
+      }
+    ]
+  },
+  {
+    "path": "seo-geo/evaluate/performance-monitor/references/kpi-definitions.md",
+    "hits": [
+      {
+        "line": 7,
+        "text": "| Category | KPI | Formula / source | Good | Warning / action trigger |"
+      }
+    ]
+  },
+  {
+    "path": "seo-geo/implement/content-writer/references/title-formulas.md",
+    "hits": [
+      {
+        "line": 5,
+        "text": "## Formula Matrix"
+      }
+    ]
+  },
+  {
+    "path": "seo-geo/implement/serp-markup-builder/references/ctr-and-social-reference.md",
+    "hits": [
+      {
+        "line": 5,
+        "text": "| Formula | Template | Best For |"
+      }
+    ]
+  },
+  {
+    "path": "seo-geo/implement/serp-markup-builder/references/meta-instructions-detail.md",
+    "hits": [
+      {
+        "line": 3,
+        "text": "Compact workflow, formula set, alignment checks, and example output for the Meta Tags Optimizer skill."
+      },
+      {
+        "line": 44,
+        "text": "Preferred formula:"
+      }
+    ]
+  },
+  {
+    "path": "seo-geo/implement/serp-markup-builder/references/meta-tag-formulas.md",
+    "hits": [
+      {
+        "line": 7,
+        "text": "| Intent / Type | Formula Patterns |"
+      }
+    ]
+  },
+  {
+    "path": "seo-geo/survey/keyword-research/SKILL.md",
+    "hits": [
+      {
+        "line": 85,
+        "text": "Work BOFU first when revenue is the goal; use TOFU/MOFU for reach and GEO answer coverage. (Impact×Confidence + funnel-stage scoring adapted from an external SEO-ops competitive analysis.)"
+      }
+    ]
+  },
+  {
+    "path": "seo-geo/survey/keyword-research/references/instructions-detail.md",
+    "hits": [
+      {
+        "line": 64,
+        "text": "Opportunity formula:"
+      }
+    ]
+  },
+  {
+    "path": "social/craft/social-creative-builder/SKILL.md",
+    "hits": [
+      {
+        "line": 6,
+        "text": "description: 'Use when the user asks to \"turn this idea into posts for every platform\", \"write the X thread / LinkedIn post / 小红书 note\", or \"spec the carousel slides\"; turns one idea into N platform-native ready-to-paste packages — post/thread, caption, Threads text, 小红书 note, link post with first-comment placement — each adapted per the dated platform norm card (never verbatim cross-posting), every product claim held to approved claims-ledger wording or flagged [needs source], every variant tagged {formula | hook family | CTA type | signal optimized}, plus a carousel slide-spec mode (intro/content/outro slide roles, per-element char budgets, 小红书 3:4 / IG 4:5 / LinkedIn document PDF artboards, text-safe-zone + alt-text checklist). Not for creator deliverable briefs — use brief-generator; not for repurposing existing assets with paid boost — use content-amplifier. 社媒文案/一稿多发改写/小红书笔记/轮播图脚本'"
+      }
+    ]
+  },
+  {
+    "path": "social/host/social-selling-planner/SKILL.md",
+    "hits": [
+      {
+        "line": 52,
+        "text": "Keyless Tier-1 by construction: the block is built from the user's own pipeline list, engagement log, and platform exports. Closed platforms (LinkedIn/X/IG/小红书/微信公众号) have no compliant keyless read — their numbers enter as user-exported native analytics (Measured, as-of date) or screenshots (User-provided). Bluesky standing can be read keyless via `scripts/connectors/bluesky.py`; trigger corroboration (funding/launch news) via `scripts/connectors/tavily.py` or `scripts/connectors/gdelt.py`, labeled proxy. LinkedIn SSI is Estimated by definition — a vendor-defined composite with an undisclosed formula. See [CONNECTORS.md](../../../CONNECTORS.md)."
+      }
+    ]
+  },
+  {
+    "path": "social/observe/social-measurement-loop/SKILL.md",
+    "hits": [
+      {
+        "line": 64,
+        "text": "5. **EMV exec-translation (only on request).** Compute earned-media-value with its formula source named, label it Estimated exec-translation, and keep it out of every score, trend, and decision — it exists for stakeholder communication only."
+      }
+    ]
+  }
+]

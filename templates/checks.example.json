@@ -1,0 +1,6 @@
+[
+ {"id":"crawlability","weight":3,"status":"pass","evidence":"Example only: robots does not disallow a sampled path"},
+ {"id":"indexation","weight":3,"status":"missing"},
+ {"id":"content","weight":2,"status":"partial","evidence":"Example only: sampled page lacks original evidence"},
+ {"id":"conversion","weight":2,"status":"fail","evidence":"Example only: test event missing"}
+]
